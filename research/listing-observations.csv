@@ -276,3 +276,53 @@ observed_on,property_id,mls,address,asking_price,status_notes,source
 2026-11-22,P61,R3179603,19-16789 60 Avenue,750000,"Added 2026-11-22; Zolo listing verified Active on 2026-11-22; 4-bed end unit, fenced south-facing yard; listed Nov 5, 2026; price cut $35,000 on Nov 17 (was $785,000); open house Nov 22, 2:00-4:00 pm.",https://www.zolo.ca/surrey-real-estate/16789-60-avenue/19
 2026-11-22,P62,R3158441,11-11875 210 Street,669999,"Added 2026-11-22; Zolo listing verified Active on 2026-11-22; fully fenced private yard with gazebo; listed Aug 25, 2026; price cut $30,000 on Nov 4 (was $699,999).",https://www.zolo.ca/maple-ridge-real-estate/11875-210-street/11
 2026-11-22,P63,R3179017,30-21801 Dewdney Trunk Road,690000,"Added 2026-11-22; Zolo listing verified Active on 2026-11-22; fully fenced massive private backyard; listed Oct 27, 2026; marketing text says 4-bed, structured fields 3 bed / 3 bath.",https://www.zolo.ca/maple-ridge-real-estate/21801-dewdney-trunk-road/30
+2026-11-29,P06,R3183723,15669 20 Avenue,699000,Confirmed active.,https://www.zolo.ca/surrey-real-estate/15669-20-avenue
+2026-11-29,P07,R3179229,24222 103 Avenue,1039000,Confirmed active.,https://kleinresidential.ca/listing/980043/house-for-sale-24222-103-avenue-maple-ridge-british-columbia/
+2026-11-29,P08,R3144039,12326 Aurora Street,1059000,Confirmed active.,https://www.estateblock.com/maple-ridge/12326-aurora-st-36248
+2026-11-29,P09,R3176554,6926 190 Street,1099000,Confirmed active.,https://homicity.com/ca-bc-greater-vancouver-surrey/real-estate/6926-190-street
+2026-11-29,P10,R3178751,27191 28A Avenue,999000,Confirmed active.,https://www.zolo.ca/langley-real-estate/27191-28a-avenue
+2026-11-29,P11,R3177701,20030 48 Avenue,1199000,Confirmed active.,https://vancouvernashdom.com/langley-open-houses-houses/listing.r3177701-20030-48-avenue-langley-v3a-6p3.110152954/feed/feed/feed/
+2026-11-29,P12,R3163557,4536 208 Street,1099000,Confirmed active.,https://kleinresidential.ca/listing/950856/townhouse-for-sale-4536-208-street-langley-british-columbia/
+2026-11-29,P15,R3161907,14-22128 48A Avenue,795000,Confirmed active.,https://www.estateblock.com/langley/14-22128-48a-ave-107563
+2026-11-29,P17,R3175794,35-2450 Lobb Avenue,824900,Confirmed active.,https://www.remax.ca/bc/port-coquitlam-real-estate/35-2450-lobb-avenue-wp_idm73000004-30407767-lst
+2026-11-29,P19,R3183151,3-98 Begin Street,839000,Confirmed active.,https://www.zolo.ca/coquitlam-real-estate/98-begin-street/3
+2026-11-29,P20,R3172668,2-2990 Mariner Way,849000,Confirmed active.,https://jackrealty.ca/en/listings/ranch-park/listing.r3172668-2-2990-mariner-way-coquitlam-v3c-4k1.110014426/
+2026-11-29,P21,R3172799,11-23986 104 Avenue,699900,Confirmed active.,https://www.estateblock.com/maple-ridge/11-23986-104-ave-1972983
+2026-11-29,P23,R3169326,77-20350 53 Avenue,479900,Confirmed active.,https://www.estateblock.com/langley/77-20350-53-ave-1575336
+2026-11-29,P24,R3163723,11-6555 192A Street,634880,Confirmed active.,https://www.estateblock.com/surrey/11-6555-192a-st-1957309
+2026-11-29,P26,R3152853,37-20449 66 Avenue,734900,Confirmed active.,https://www.estateblock.com/langley/37-20449-66-ave-1933749
+2026-11-29,P28,R3169441,32-9525 204 Street,749900,Confirmed active.,https://www.estateblock.com/langley/32-9525-204-st-1968095
+2026-11-29,P29,R3158909,51-4967 220 Street,749900,Confirmed active.,https://www.zolo.ca/langley-real-estate/4967-220-street/51
+2026-11-29,P30,R3174981,29-5515 199a Street,749000,Confirmed active.,https://www.zolo.ca/langley-real-estate/5515-199a-street/29
+2026-11-29,P31,R3175484,13-621 Langside Avenue,889900,Confirmed active.,https://www.zolo.ca/coquitlam-real-estate/621-langside-avenue/13
+2026-11-29,P32,R3175457,112-1225 Mitchell Street,899000,Confirmed active.,https://www.estateblock.com/coquitlam/112-1225-mitchell-st-1949319
+2026-11-29,P33,R3167808,17-2560 Pitt River Road,870000,Confirmed active.,https://vancouvernashdom.com/port-coquitlam-townhouses-duplexes-open-houses-this-weekend/listing.r3167808-17-2560-pitt-river-road-port-coquitlam-v3c-0g6.109850725/
+2026-11-29,P34,R3176002,40-1355 Citadel Drive,879000,Confirmed active.,https://www.zolo.ca/port-coquitlam-real-estate/1355-citadel-drive/40
+2026-11-29,P35,R3175179,21-12268 189a Street,809700,"Confirmed active at unit level on EstateBlock. Strata fee still not credibly shown (listed as 0 — left null); tax $4,967.97 (2024).",https://www.estateblock.com/pitt-meadows/21-12268-189a-st-1979870
+2026-11-29,P37,R3185791,30-13260 236 Street,730000,"Relisted under new MLS R3185791 at $730,000 (was R3177346 at $750,000); listed Nov 23, 2026. Open house Nov 29, 1:00-3:00 pm.",https://www.zolo.ca/maple-ridge-real-estate/13260-236-street/30
+2026-11-29,P39,R3150431,26-15850 85 Avenue,775000,Confirmed active.,https://www.estateblock.com/surrey/26-15850-85-ave-1930606
+2026-11-29,P40,R3173710,14-6945 185 Street,775000,Confirmed active via live-browser check.,https://www.kijiji.ca/v-condo-for-sale/delta-surrey-langley/14-6945-185-street-surrey-british-columbia/1744753046
+2026-11-29,P41,R3177355,11382 240 Street,1099999,Confirmed active.,https://homicity.com/ca-bc-greater-vancouver-maple-ridge/real-estate/11382-240-street
+2026-11-29,P42,R3183505,2663 275a Street,1149888,Confirmed active.,https://www.zolo.ca/langley-real-estate/2663-275a-street
+2026-11-29,P44,R3173322,107-2228 Welcher Avenue,544900,Confirmed active.,https://www.estateblock.com/port-coquitlam/107-2228-welcher-ave-1974377
+2026-11-29,P46,R3172688,231 Balmoral Place,748000,Confirmed active.,https://www.zolo.ca/port-moody-real-estate/231-balmoral-place
+2026-11-29,P47,R3186535,461 Carlsen Place,849000,"Relisted under new MLS R3186535 at $849,000 (was R3149832); listed Nov 25, 2026. Strata $561.06/mo, tax $3,947.94 (2026).",https://www.zolo.ca/port-moody-real-estate/461-carlsen-place
+2026-11-29,P48,R3168166,520 Cardiff Way,824800,"Pending: Zolo shows status Pending with close price $803,000; contract status change 2026-11-06.",https://www.zolo.ca/port-moody-real-estate/520-cardiff-way
+2026-11-29,P49,R3162285,23-15 Forest Park Way,799900,Confirmed active.,https://vancouvernashdom.com/port-moody-heritage-woods-townhouses/SearchResults.form/
+2026-11-29,P50,R3172640,57-65 Foxwood Drive,879000,Removed: live-browser check found the listing terminated; no close price shown.,https://tomjahed.ca/building/forest-hill-65-foxwood-drive/
+2026-11-29,P52,R3179046,41-20222 96 Avenue,899000,Confirmed active.,https://www.zolo.ca/langley-real-estate/20222-96-avenue/41
+2026-11-29,P53,R3179584,1-18818 71 Avenue,799999,"Pending: close price $779,500; contract status change 2026-11-12 (live-browser check).",https://www.estateblock.com/surrey/building/joi-2-EPS2862
+2026-11-29,P54,R3173489,102-2915 Norman Avenue,749900,Confirmed active.,https://www.bccondosandhomes.com/listing/r3173489-102-2915-norman-avenue-coquitlam-bc-v3c-4h8
+2026-11-29,P55,R3185898,81-688 Edgar Avenue,799000,"Relisted under new MLS R3185898 at $799,000 (was R3179848 at $839,900); listed Nov 24, 2026.",https://www.zolo.ca/coquitlam-real-estate/688-edgar-avenue/81
+2026-11-29,P56,R3179710,15-23281 Kanaka Way,824800,Confirmed active.,https://www.zolo.ca/maple-ridge-real-estate/23281-kanaka-way/15
+2026-11-29,P57,R3163135,14-20350 68 Avenue,698800,"Pending: close price $698,000; contract status change 2026-11-14 (live-browser check).",https://www.strawhomes.com/100-7947-209-street-langley-bc-v2y-0y6/
+2026-11-29,P58,R3182104,2-20761 Duncan Way,749999,Confirmed active.,https://www.zolo.ca/langley-real-estate/20761-duncan-way/2
+2026-11-29,P59,R3175746,5-20582 67 Avenue,799900,Confirmed active.,https://www.zolo.ca/langley-real-estate/20582-67-avenue/5
+2026-11-29,P60,R3179479,25-315 Schoolhouse Street,769000,Confirmed active.,https://www.zolo.ca/coquitlam-real-estate/315-schoolhouse-street/25
+2026-11-29,P61,R3179603,19-16789 60 Avenue,750000,Confirmed active.,https://www.zolo.ca/surrey-real-estate/16789-60-avenue/19
+2026-11-29,P62,R3158441,11-11875 210 Street,669999,Confirmed active.,https://www.zolo.ca/maple-ridge-real-estate/11875-210-street/11
+2026-11-29,P63,R3179017,30-21801 Dewdney Trunk Road,690000,Confirmed active.,https://www.zolo.ca/maple-ridge-real-estate/21801-dewdney-trunk-road/30
+2026-11-29,P64,R3180369,57-11252 Cottonwood Drive,768000,"Added 2026-11-29; Zolo listing verified Active on 2026-11-29; huge fully fenced newly landscaped backyard; listed Nov 3, 2026.",https://www.zolo.ca/maple-ridge-real-estate/11252-cottonwood-drive/57
+2026-11-29,P65,R3174901,44-21535 88 Avenue,849000,"Added 2026-11-29; Zolo listing verified Active on 2026-11-29; 4-bed, fenced private yard; listed Oct 13, 2026.",https://www.zolo.ca/langley-real-estate/21535-88-avenue/44
+2026-11-29,P66,R3184891,54-13499 92 Avenue,775000,"Added 2026-11-29; Zolo listing verified Active on 2026-11-29; very private fully fenced backyard; listed Nov 16, 2026.",https://www.zolo.ca/surrey-real-estate/13499-92-avenue/54
+2026-11-29,P67,R3180862,10256 243a Street,979000,"Added 2026-11-29; Zolo listing verified Active on 2026-11-29; detached with advertised self-contained 1-bed suite, fully fenced backyard; listed Nov 3, 2026.",https://www.zolo.ca/maple-ridge-real-estate/10256-243a-street

@@ -35,6 +35,9 @@ This compares asking prices with asking prices inside this sample. It is not a v
 | 6.5/10 | P57 — 14-20350 68 Avenue | Promising — fenced yard, low total |
 | 6.5/10 | P58 — 2-20761 Duncan Way | Promising — fenced yard, low total |
 | 6.5/10 | P59 — 5-20582 67 Avenue | Promising — 4-bed, cul-de-sac, fenced yard |
+| 6.5/10 | P61 — 19-16789 60 Avenue | Promising — 4-bed, fenced yard, low total |
+| 6.5/10 | P62 — 11-11875 210 Street | Promising — fenced yard, lowest total of the new batch |
+| 6.5/10 | P64 — 57-11252 Cottonwood Drive | Promising — huge fenced yard, newer build |
 | 6.0/10 | P04 — 9-8968 208 Street | Promising if buffered from 208 Street |
 | 6.0/10 | P13 — 8-19240 119 Avenue | Lower-cost yard candidate |
 | 6.0/10 | P28 — 32-9525 204 Street | Promising — walk-out fenced yard, strong elementary lead |
@@ -49,6 +52,10 @@ This compares asking prices with asking prices inside this sample. It is not a v
 | 6.0/10 | P52 — 41-20222 96 Avenue | Promising — huge yard, just above target |
 | 6.0/10 | P56 — 15-23281 Kanaka Way | Promising — within target, patio flagged |
 | 6.0/10 | P60 — 25-315 Schoolhouse Street | Promising — renovated end unit, fenced yard |
+| 6.0/10 | P63 — 30-21801 Dewdney Trunk Road | Promising — fenced yard, high tax |
+| 6.0/10 | P65 — 44-21535 88 Avenue | Promising — 4-bed Walnut Grove, total near ceiling |
+| 6.0/10 | P66 — 54-13499 92 Avenue | Promising — fenced yard, older build |
+| 6.0/10 | P67 — 10256 243a Street | Promising — detached with suite, lowest price in its class |
 | 5.5/10 | P02 — 27-1338 Hames Crescent | Promising home; school pathway unresolved |
 | 5.5/10 | P03 — 1-19236 119 Avenue | Good outdoor/commute candidate; school tradeoff |
 | 5.5/10 | P15 — 14-22128 48A Avenue | Good garage/outdoor option if two bedrooms suffice |
@@ -606,13 +613,16 @@ Important notes:
 
 **6.5/10 · Promising — Silver Valley, 4 bedrooms · low confidence**
 
+**Availability update 2026-11-29: relisted** — now under new MLS R3185791 at $730,000 (was R3177346 at $750,000); confirmed active; listed Nov 23, 2026. Open house Nov 29, 1:00–3:00 pm.
+
 4 bedrooms; 2017 build; fully fenced front yard and corner unit; strata ($394.60/mo) and tax ($4,365.17, 2026) verified; Maple Ridge Park roughly 7-11 min walk — the closest park in the batch; single garage plus a 2nd space.
 
-Total monthly planning estimate ~$4,258/mo at 4.75%/25yr with $250k down, within the $5,000 total target; tax is high ($4,365.17, 2026); transit 80-110 min to Waterfront Station — the longest range in the batch; Harry Hooge Elementary has no verified Fraser Institute 2023/24 rating; catchment and school safety unverified.
+Total monthly planning estimate ~$4,136/mo at 4.75%/25yr with $250k down, within the $5,000 total target; tax is high ($4,365.17, 2026); transit 80-110 min to Waterfront Station — the longest range in the batch; Harry Hooge Elementary has no verified Fraser Institute 2023/24 rating; catchment and school safety unverified.
 
 Important notes:
 
-- Mortgage-only ~$2,837/mo; total monthly planning estimate ~$4,258/mo.
+- Mortgage-only ~$2,724/mo; total monthly planning estimate ~$4,136/mo.
+- Relisted Nov 29, 2026 under new MLS R3185791 at $730,000 (was $750,000); open house Nov 29, 1:00–3:00 pm.
 - Asking price is not a sale price.
 
 ## P38 — 4-11282 Cottonwood Drive
@@ -649,6 +659,8 @@ Important notes:
 ## P40 — 14-6945 185 Street
 
 **7.0/10 · Promising — Clayton Park at the door · low confidence**
+
+**Availability update 2026-11-29: confirmed active** — live-browser check at $775,000 (MLS R3173710).
 
 Fully fenced sunny turf yard; oversized double side-by-side garage; strata ($316.39/mo) and tax ($3,653.77, 2026) verified; Clayton Park roughly 4-8 min walk — the closest park in the batch; 2016 build; open house Oct 25, 2-4 pm.
 
@@ -756,3 +768,5 @@ Availability update 2026-11-01: weekly refresh re-checked all 46 active candidat
 Availability update 2026-11-08: weekly refresh re-checked all 46 active candidates. Newly pending: P43 (close $600,000, contract change Oct 7). Price cuts on still-active homes: P24 to $634,880, P29 to $749,900 and P30 to $749,000. One replacement added (P57, 14-20350 68 Avenue, Willoughby Heights, $698,800, verified Active Nov 8, 2026); the sample is now 57 homes with 46 active candidates. Fit leaders unchanged at 7.0/10: P31, P36, P40, P53 and P54; none scores above 7.0. P57 scores 6.5/10 with the lowest 3-bed townhouse total in the sample (~$3,763/mo). Fills: P26 and P28 strata/tax, P44 strata/tax, P35 tax, P09 year built, P10 tax, P12/P30/P41/P42 tax years, P15 strata. P46's Oct 25 record was substantially wrong and is corrected from Zolo/REW (both agree): 3 beds (not 2), 1,385 sqft (not 1,287), built 1979 (not 2007), strata $403/mo, tax $3,431 (2025), 1 carport space; listed Oct 5, 2026, so the 241-days-on-market claim was also wrong. P29's market fit moved to Above (+16.1% vs the Township of Langley townhouse median) after its cut. Open houses Nov 8: P04, P07, P11, P12, P17 and P29. What could not be verified: P19's tax (still not shown on the listing page); P35's strata fee (still not shown); P20's year built (unit-level 1977 vs building 1978 — record keeps 1978).
 
 Availability update 2026-11-15: weekly refresh re-checked all 46 active candidates. Newly pending: P27 (close $825,000, contract change Oct 24) and P36 (close $685,000, contract change Oct 23; close price shown in the Zolo page data block only). Newly sold: P51 (Zealty shows sold, published Oct 30; close price and sale date not publicly shown). All three leave the active comparison and are retained as priced comparables; P36 was a 7.0/10 fit leader, so the leaders are now P31, P40, P53 and P54. Relisted under new MLS numbers at lower prices: P06 ($699,000, R3183723), P19 ($839,000, R3183151) and P42 ($1,149,888, R3183505). Price cuts on still-active homes: P10 to $999,000, P15 to $795,000, P17 to $824,900, P44 to $544,900 and P47 to $849,000; P47's total (~$4,965/mo) is now within the $5,000 total target. P20 confirmed Active on REALTOR.ca at $849,000 — the $840,000 Sold entry in the Oct 2026 Ranch Park market report is a different unit in the complex, not unit 2. P50 confirmed Active on REALTOR.ca at $879,000 after Zolo/REW searches found no live listing. Three replacements added (P58–P60), all townhouses with private fenced yards verified Active Nov 15, 2026; the sample is now 60 homes with 46 active candidates. New fit leaders: none — P58 and P59 score 6.5/10, P60 scores 6.0/10; no home scores above 7.0. P59's nearest park (Willoughby Community Park) is ~30 min walk, at the edge of the 20–30 minute target. Fills: P19 tax $2,843 (2025) from REW.ca. Open houses Nov 15: P12 (12:00–5:00 pm) and P59 (listing text 1–3pm vs Zolo event block 12–2pm — times conflict). What could not be verified: P35's strata fee (still not shown on the listing page — the page data block lists Association Fee 0, not credible, left missing); P51's close price and sale date (masked behind sign-in walls); P60's return-to-market reason (prior $799,000 listing R3112163, Apr 2026).
+
+Availability update 2026-11-29: weekly refresh re-checked all 46 active candidates. Newly pending: P48 (close $803,000, contract change Nov 6), P53 (close $779,500, contract change Nov 12) and P57 (close $698,000, contract change Nov 14). Newly removed: P50 (live-browser check found the listing terminated; no close price shown). All four leave the active comparison and are retained as priced comparables; P53 was a 7.0/10 fit leader, so the leaders are now P31, P40 and P54. Relisted under new MLS numbers: P37 ($730,000, R3185791, listed Nov 23), P47 ($849,000, R3186535, listed Nov 25; strata $561.06/mo and tax $3,947.94 for 2026 filled) and P55 ($799,000, R3185898, listed Nov 24; cut $40,900). P40 confirmed Active via live-browser check at $775,000. Four replacements added (P64–P67): three townhouses with fenced yards and one detached house with an advertised existing suite (P67, 10256 243a Street, Albion, $979,000), all verified Active Nov 29, 2026; the sample is now 67 homes with 46 active candidates. New fit leaders: none — P64 scores 6.5/10, P65, P66 and P67 score 6.0/10; no home scores above 7.0. Open house Nov 29: P37 (1:00–3:00 pm). What could not be verified: P35's strata fee (still listed as 0, not credible, left null); P49's strata fee and tax (not shown on any source found); district-confirmed catchments for P64–P67 (listing leads only).

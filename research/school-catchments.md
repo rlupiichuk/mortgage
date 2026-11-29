@@ -71,6 +71,10 @@ Current means the proposed neighbourhood pathway for the current research year. 
 | [19-16789 60 Avenue](https://www.google.com/maps/search/?api=1&query=19-16789+60+Avenue%2C+Surrey%2C+BC%2C+Canada) | [Surrey Centre Elementary](https://studentsuccess.gov.bc.ca/school/03636039) → [Lord Tweedsmuir Secondary](https://surreyschools.ca/tweeds/our-school) | None established | District-confirmed via district school locator, checked 2026-11-22 | Not needed |
 | [11-11875 210 Street](https://www.google.com/maps/search/?api=1&query=11-11875+210+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | [Fairview Elementary](https://elementary.sd42.ca/fairview/) → [Westview Secondary](https://www.sd42.ca/secondary-school/westview-secondary/) | None established | District-confirmed via district school locator, checked 2026-11-22 | Not needed |
 | [30-21801 Dewdney Trunk Road](https://www.google.com/maps/search/?api=1&query=30-21801+Dewdney+Trunk+Road%2C+Maple+Ridge%2C+BC%2C+Canada) | [Glenwood Elementary](https://elementary.sd42.ca/glenwood/) → [Maple Ridge Secondary](https://www.sd42.ca/secondary-school/maple-ridge-secondary/) | None established | District-confirmed via district school locator, checked 2026-11-22 | Not needed |
+| [57-11252 Cottonwood Drive](https://www.google.com/maps/search/?api=1&query=57-11252+Cottonwood+Drive%2C+Maple+Ridge%2C+BC%2C+Canada) | [Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) → [Thomas Haney Secondary](https://secondary.sd42.ca/thss/) | None established | Listing/nearby lead; verify | Not needed |
+| [44-21535 88 Avenue](https://www.google.com/maps/search/?api=1&query=44-21535+88+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | [Topham Elementary](https://www.sd35.bc.ca/topham) → [Walnut Grove Secondary](https://www.sd35.bc.ca/wgss) | None established | Listing/nearby lead; verify | Not needed |
+| [54-13499 92 Avenue](https://www.google.com/maps/search/?api=1&query=54-13499+92+Avenue%2C+Surrey%2C+BC%2C+Canada) | [Betty Huff Elementary](https://www.surreyschools.ca/bettyhuff) → [Queen Elizabeth Secondary](https://www.surreyschools.ca/queene?id=1040) | None established | Listing/nearby lead; verify | Not needed |
+| [10256 243a Street](https://www.google.com/maps/search/?api=1&query=10256+243a+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | [Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) → [Samuel Robertson Technical Secondary](https://secondary.sd42.ca/srt/) | None established | Listing/nearby lead; verify | Not needed |
 
 ## Evidence and unresolved issues
 
@@ -451,3 +455,27 @@ District-confirmed via the SD42 Baragar School Locator for the 11875–11955 210
 District-confirmed via the SD42 Baragar School Locator for the 21631–21861 Dewdney Trunk Road range, checked Nov 22, 2026: Glenwood Elementary (K–7) and Maple Ridge Secondary (8–12). The listing lead correctly named Glenwood Elementary but incorrectly named Westview Secondary; the locator returns Maple Ridge Secondary instead. The French Immersion track is Laity View Elementary (Early K–7) / Eric Langton Elementary (Late 6–7) / Maple Ridge Secondary (8–12). Locator result is at street-range level (21631–21861 Dewdney Trunk Road as a whole, not unit 30 specifically). SD42 shows no capacity or enrolment figures in the locator; SD42 notes a child may not be assigned to the catchment school if the building is at capacity. No before/after care or school safety conclusion.
 
 [Official district locator/guidance](https://www.sd42.ca/school-locator/). [District-confirmed catchment (SD42 Baragar School Locator)](http://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC42) · [Property advertisement / school leads](https://www.zolo.ca/maple-ridge-real-estate/21801-dewdney-trunk-road/30) · [Official school identity: Glenwood Elementary](https://elementary.sd42.ca/glenwood/) · [Official school identity: Maple Ridge Secondary](https://www.sd42.ca/secondary-school/maple-ridge-secondary/)
+
+### P64 — 57-11252 Cottonwood Drive
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Alexander Robinson Elementary; Thomas Haney Secondary; Maple Ridge Elementary and Maple Ridge Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).
+
+[Official district locator/guidance](https://www.sd42.ca/school-locator/). [Property advertisement / school leads](https://www.zolo.ca/maple-ridge-real-estate/11252-cottonwood-drive/57) · [Official school identity: Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) · [Official school identity: Thomas Haney Secondary](https://secondary.sd42.ca/thss/)
+
+### P65 — 44-21535 88 Avenue
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Topham Elementary; Walnut Grove Secondary; James Kennedy Elementary and Langley Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion.
+
+[Official district locator/guidance](https://www.sd35.bc.ca/school-locator). [Property advertisement / school leads](https://www.zolo.ca/langley-real-estate/21535-88-avenue/44) · [Official school identity: Topham Elementary](https://www.sd35.bc.ca/topham) · [Official school identity: Walnut Grove Secondary](https://www.sd35.bc.ca/wgss)
+
+### P66 — 54-13499 92 Avenue
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Betty Huff Elementary; Queen Elizabeth Secondary; Cindrich Elementary, A H P Matthew Elementary and Enver Creek Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).
+
+[Official district locator/guidance](https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36). [Property advertisement / school leads](https://www.zolo.ca/surrey-real-estate/13499-92-avenue/54) · [Official school identity: Betty Huff Elementary](https://www.surreyschools.ca/bettyhuff) · [Official school identity: Queen Elizabeth Secondary](https://www.surreyschools.ca/queene?id=1040)
+
+### P67 — 10256 243a Street
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this home (Alexander Robinson Elementary; Samuel Robertson Technical Secondary; Fort Langley Elementary and Meadowridge also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).
+
+[Official district locator/guidance](https://www.sd42.ca/school-locator/). [Property advertisement / school leads](https://www.zolo.ca/maple-ridge-real-estate/10256-243a-street) · [Official school identity: Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) · [Official school identity: Samuel Robertson Technical Secondary](https://secondary.sd42.ca/srt/)

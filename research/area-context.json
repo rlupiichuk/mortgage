@@ -1279,6 +1279,84 @@
       "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
       "status": "Park lead researched; entrance/access/crossing controls require confirmation",
       "checked_on": "2026-11-22"
+    },
+    "P64": {
+      "name": "Pazarena Park",
+      "address": "11270 Pazarena Pl, Maple Ridge, BC",
+      "url": "https://www.mapleridge.ca/parks-recreation/recreation-facilities/park-pazarena-place",
+      "features": [
+        "Playground"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        8,
+        14
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-11-29"
+    },
+    "P65": {
+      "name": "Walnut Grove Community Park",
+      "address": "89 Avenue & Walnut Grove Drive, Langley, BC",
+      "url": "https://facilities.tol.ca/Home/Detail?Id=4e997029-bc0f-40e7-91c3-57723b11f65b",
+      "features": [
+        "Playground",
+        "Spray park (seasonal)",
+        "Skateboard park",
+        "Picnic shelters",
+        "Trails"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        10,
+        18
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-11-29"
+    },
+    "P66": {
+      "name": "Bear Creek Park",
+      "address": "Surrey, BC",
+      "url": "https://www.surrey.ca/culture-recreation/2083.aspx",
+      "features": [
+        "Playgrounds",
+        "Spray park (seasonal)",
+        "Gardens",
+        "Walking trails"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        16,
+        24
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-11-29"
+    },
+    "P67": {
+      "name": "Albion Park",
+      "address": "24460 104 Avenue, Maple Ridge, BC",
+      "url": "https://www.mapleridge.ca/parks-recreation/recreation-facilities/albion-park",
+      "features": [
+        "Playground",
+        "Trails",
+        "Bike skills",
+        "Washrooms"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        8,
+        16
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-11-29"
     }
   },
   "crime_source": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006301",

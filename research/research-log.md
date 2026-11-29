@@ -1,5 +1,11 @@
 # Research log
 
+## 2026-11-29 — Weekly refresh: availability re-check, four removals, four replacements
+
+Re-checked all 46 active candidates live (Zolo, REW, EstateBlock, brokerage pages, live-browser confirmations). Newly pending: P48 (close $803,000, contract change Nov 6), P53 (close $779,500, contract change Nov 12) and P57 (close $698,000, contract change Nov 14). Newly removed: P50 (live-browser check found the listing terminated; no close price shown). All four leave the active comparison and are retained as priced comparables; P53 was a 7.0/10 fit leader, so the leaders are now P31, P40 and P54. Relisted under new MLS numbers: P37 ($730,000, R3185791, listed Nov 23; cut $20,000), P47 ($849,000, R3186535, listed Nov 25; price unchanged) and P55 ($799,000, R3185898, listed Nov 24; cut $40,900). P40 confirmed Active via live-browser check at $775,000. Four replacements added (P64–P67): three townhouses with fenced yards and one detached house with an advertised existing suite (P67, 10256 243a Street, Albion, $979,000 — the lowest-priced detached-with-suite home in the sample), all verified Active Nov 29, 2026; the sample is now 67 homes with 46 active candidates. No new fit leaders: P64 scores 6.5/10, P65, P66 and P67 score 6.0/10; none scores above 7.0. Market-fit figures recomputed before rebuilding; index.html, property-comparison.csv and property-cost-comparison.md rebuilt. Open house Nov 29: P37 (1:00–3:00 pm).
+
+Fills: P47 strata $561.06/mo and tax $3,947.94 (2026), P55 strata $291.05/mo and tax $3,395.29 (2025), P35 tax $4,967.97 (2024) confirmed. What could not be verified: P35's strata fee (still listed as 0 on EstateBlock and Zolo's data block — not credible, left null); P49's strata fee and taxes (not shown on any source found); district-confirmed catchments for P64–P67 (listing leads only); P67's suite permit, tenancy and achievable rent.
+
 ## 2026-11-22 — District-confirm P61–P63 catchments
 
 - P61 Cloverdale (16789 60 Ave): SD36 Baragar locator confirms Surrey Centre Elementary (K–7) / Lord Tweedsmuir Secondary (8–12) — the listing lead matched exactly. Locator result at street-range level (16789–16793 60 Ave). Capacity: Surrey Centre 430 capacity / 368 enrolment; Lord Tweedsmuir 1,400 capacity / 1,852 enrolment — enrolment above stated capacity, no explicit warning shown.

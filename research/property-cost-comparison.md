@@ -52,7 +52,7 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P34 | [40-1355 Citadel Drive](https://www.google.com/maps/search/?api=1&query=40-1355+Citadel+Drive%2C+Port+Coquitlam%2C+BC%2C+Canada) | $879,000 | $3,569 | $408 | $3,415 | $4,262 | $4,979 | $4,979 | not modelled |
 | P35 | [21-12268 189a Street](https://www.google.com/maps/search/?api=1&query=21-12268+189a+Street%2C+Pitt+Meadows%2C+BC%2C+Canada) | $809,700 | $3,176 | unknown | $4,968 | unknown | unknown | unknown | not modelled |
 | P36 | [23-12018 237 Street](https://www.google.com/maps/search/?api=1&query=23-12018+237+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $699,900 | $2,553 | $325 | $4,126 | $3,222 | $3,863 | $3,863 | not modelled |
-| P37 | [30-13260 236 Street](https://www.google.com/maps/search/?api=1&query=30-13260+236+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $750,000 | $2,837 | $395 | $4,365 | $3,596 | $4,258 | $4,258 | not modelled |
+| P37 | [30-13260 236 Street](https://www.google.com/maps/search/?api=1&query=30-13260+236+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $730,000 | $2,724 | $395 | $4,365 | $3,482 | $4,136 | $4,136 | not modelled |
 | P38 | [4-11282 Cottonwood Drive](https://www.google.com/maps/search/?api=1&query=4-11282+Cottonwood+Drive%2C+Maple+Ridge%2C+BC%2C+Canada) | $799,900 | $3,120 | $513 | $4,600 | $4,017 | $4,700 | $4,700 | not modelled |
 | P39 | [26-15850 85 Avenue](https://www.google.com/maps/search/?api=1&query=26-15850+85+Avenue%2C+Surrey%2C+BC%2C+Canada) | $775,000 | $2,979 | $290 | $3,454 | $3,557 | $4,230 | $4,230 | not modelled |
 | P40 | [14-6945 185 Street](https://www.google.com/maps/search/?api=1&query=14-6945+185+Street%2C+Surrey%2C+BC%2C+Canada) | $775,000 | $2,979 | $316 | $3,654 | $3,600 | $4,273 | $4,273 | not modelled |
@@ -62,7 +62,7 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P44 | [107-2228 Welcher Avenue](https://www.google.com/maps/search/?api=1&query=107-2228+Welcher+Avenue%2C+Port+Coquitlam%2C+BC%2C+Canada) | $544,900 | $1,673 | $443 | $2,363 | $2,314 | $2,891 | $2,891 | not modelled |
 | P45 | [4-12070 207a Street](https://www.google.com/maps/search/?api=1&query=4-12070+207a+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $599,900 | $1,986 | $400 | $4,192 | $2,735 | $3,335 | $3,335 | not modelled |
 | P46 | [231 Balmoral Place](https://www.google.com/maps/search/?api=1&query=231+Balmoral+Place%2C+Port+Moody%2C+BC%2C+Canada) | $748,000 | $2,826 | $403 | $3,431 | $3,515 | $4,177 | $4,177 | not modelled |
-| P47 | [461 Carlsen Place](https://www.google.com/maps/search/?api=1&query=461+Carlsen+Place%2C+Port+Moody%2C+BC%2C+Canada) | $849,000 | $3,399 | $562 | $3,600 | $4,261 | $4,965 | $4,965 | not modelled |
+| P47 | [461 Carlsen Place](https://www.google.com/maps/search/?api=1&query=461+Carlsen+Place%2C+Port+Moody%2C+BC%2C+Canada) | $849,000 | $3,399 | $561 | $3,948 | $4,289 | $4,993 | $4,993 | not modelled |
 | P48 | [520 Cardiff Way](https://www.google.com/maps/search/?api=1&query=520+Cardiff+Way%2C+Port+Moody%2C+BC%2C+Canada) | $824,800 | $3,262 | $656 | $3,741 | $4,229 | $4,923 | $4,923 | not modelled |
 | P49 | [23-15 Forest Park Way](https://www.google.com/maps/search/?api=1&query=23-15+Forest+Park+Way%2C+Port+Moody%2C+BC%2C+Canada) | $799,900 | $3,120 | $437 | $3,577 | $3,856 | $4,539 | $4,539 | not modelled |
 | P50 | [57-65 Foxwood Drive](https://www.google.com/maps/search/?api=1&query=57-65+Foxwood+Drive%2C+Port+Moody%2C+BC%2C+Canada) | $879,000 | $3,569 | $569 | $3,529 | $4,432 | $5,149 | $5,149 | not modelled |
@@ -70,7 +70,7 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P52 | [41-20222 96 Avenue](https://www.google.com/maps/search/?api=1&query=41-20222+96+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $899,000 | $3,683 | $471 | $3,183 | $4,419 | $5,144 | $5,144 | not modelled |
 | P53 | [1-18818 71 Avenue](https://www.google.com/maps/search/?api=1&query=1-18818+71+Avenue%2C+Surrey%2C+BC%2C+Canada) | $799,999 | $3,121 | $622 | $3,538 | $4,038 | $4,721 | $4,721 | not modelled |
 | P54 | [102-2915 Norman Avenue](https://www.google.com/maps/search/?api=1&query=102-2915+Norman+Avenue%2C+Coquitlam%2C+BC%2C+Canada) | $749,900 | $2,837 | $289 | $2,812 | $3,360 | $4,023 | $4,023 | not modelled |
-| P55 | [81-688 Edgar Avenue](https://www.google.com/maps/search/?api=1&query=81-688+Edgar+Avenue%2C+Coquitlam%2C+BC%2C+Canada) | $839,900 | $3,347 | $291 | $3,395 | $3,921 | $4,621 | $4,621 | not modelled |
+| P55 | [81-688 Edgar Avenue](https://www.google.com/maps/search/?api=1&query=81-688+Edgar+Avenue%2C+Coquitlam%2C+BC%2C+Canada) | $799,000 | $3,115 | $291 | $3,395 | $3,689 | $4,372 | $4,372 | not modelled |
 | P56 | [15-23281 Kanaka Way](https://www.google.com/maps/search/?api=1&query=15-23281+Kanaka+Way%2C+Maple+Ridge%2C+BC%2C+Canada) | $824,800 | $3,262 | $500 | $4,665 | $4,150 | $4,844 | $4,844 | not modelled |
 | P57 | [14-20350 68 Avenue](https://www.google.com/maps/search/?api=1&query=14-20350+68+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $698,800 | $2,547 | $364 | $2,539 | $3,122 | $3,763 | $3,763 | not modelled |
 | P58 | [2-20761 Duncan Way](https://www.google.com/maps/search/?api=1&query=2-20761+Duncan+Way%2C+Langley+City%2C+BC%2C+Canada) | $749,999 | $2,837 | $454 | $2,471 | $3,497 | $4,160 | $4,160 | not modelled |
@@ -79,6 +79,10 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P61 | [19-16789 60 Avenue](https://www.google.com/maps/search/?api=1&query=19-16789+60+Avenue%2C+Surrey%2C+BC%2C+Canada) | $750,000 | $2,837 | $540 | $3,763 | $3,691 | $4,353 | $4,353 | not modelled |
 | P62 | [11-11875 210 Street](https://www.google.com/maps/search/?api=1&query=11-11875+210+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $669,999 | $2,383 | $375 | $3,560 | $3,055 | $3,684 | $3,684 | not modelled |
 | P63 | [30-21801 Dewdney Trunk Road](https://www.google.com/maps/search/?api=1&query=30-21801+Dewdney+Trunk+Road%2C+Maple+Ridge%2C+BC%2C+Canada) | $690,000 | $2,497 | $369 | $5,079 | $3,289 | $3,927 | $3,927 | not modelled |
+| P64 | [57-11252 Cottonwood Drive](https://www.google.com/maps/search/?api=1&query=57-11252+Cottonwood+Drive%2C+Maple+Ridge%2C+BC%2C+Canada) | $768,000 | $2,939 | $346 | $4,361 | $3,649 | $4,319 | $4,319 | not modelled |
+| P65 | [44-21535 88 Avenue](https://www.google.com/maps/search/?api=1&query=44-21535+88+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $849,000 | $3,399 | $496 | $3,060 | $4,150 | $4,854 | $4,854 | not modelled |
+| P66 | [54-13499 92 Avenue](https://www.google.com/maps/search/?api=1&query=54-13499+92+Avenue%2C+Surrey%2C+BC%2C+Canada) | $775,000 | $2,979 | $481 | $3,594 | $3,759 | $4,432 | $4,432 | not modelled |
+| P67 | [10256 243a Street](https://www.google.com/maps/search/?api=1&query=10256+243a+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $979,000 | $4,137 | $0 | $5,828 | $4,622 | $5,988 | $5,163–$5,363 | $2,899–$3,199 |
 
 ## Mortgage sensitivity
 

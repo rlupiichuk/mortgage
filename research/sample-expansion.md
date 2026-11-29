@@ -206,3 +206,30 @@ Rejected: Maple Ridge 65–22740 116 Avenue ($680,000, R3184957 — private back
 ## Scope limits
 
 No new rental income is assumed for these additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P61–P63. School safety, suite permits and live availability beyond Nov 22 remain unverified for all three additions; the catchments are now district-confirmed (see research-log.md, 2026-11-22).
+
+# Eighth expansion: November 29 refresh replacements (P64–P67)
+
+Added P64–P67 on 2026-11-29 to replace four homes that left the active comparison in the weekly refresh (P48, P53 and P57 pending; P50 terminated — see the research log). Three resale townhouses with advertised fenced yards and one detached house with an advertised existing suite, all verified Active on Zolo.ca on 2026-11-29. The sample is now 67 homes, with 46 active candidates. No new fit leaders: P64 scores 6.5/10, P65, P66 and P67 score 6.0/10; the leaders are now P31, P40 and P54 at 7.0/10 (P53, previously a leader, went pending), none scores above 7.0. P67 is the lowest-priced detached-with-suite home in the sample.
+
+| ID | Address | Asking | Note |
+|---|---|---:|---|
+| P64 | [57-11252 Cottonwood Drive](https://www.zolo.ca/maple-ridge-real-estate/11252-cottonwood-drive/57) · Cottonwood MR | $768,000 | 6.5 fit; huge fully fenced newly landscaped backyard with walkout access, gas BBQ hookup, fire pit and pergola; 3 bed / 2.5 bath, 1,634 sqft, 2014; total ~$4,319/mo, within target; $470/sqft, in line with the comparable median (+0.6%); tandem garage; Pazarena Park lead; listed Nov 3, 2026 (26 days on market) |
+| P65 | [44-21535 88 Avenue](https://www.zolo.ca/langley-real-estate/21535-88-avenue/44) · Walnut Grove | $849,000 | 6.0 fit; fenced private yard plus kitchen balcony; 4 bed / 3.5 bath, 1,768 sqft, 2005; total ~$4,854/mo, within target but near the ceiling; $480/sqft, in line with the comparable median (+0.8%); double garage; Walnut Grove Community Park lead; listed Oct 13, 2026 (47 days on market) |
+| P66 | [54-13499 92 Avenue](https://www.zolo.ca/surrey-real-estate/13499-92-avenue/54) · Queen Mary Park Surrey | $775,000 | 6.0 fit; very private fully fenced backyard with large patio; corner unit; 3 bed / 2.5 bath, 1,493 sqft, 1997; total ~$4,432/mo, within target; $519/sqft, in line with the comparable median (+1.3%); side-by-side double garage; Bear Creek Park lead; listed Nov 16, 2026 (13 days on market) |
+| P67 | [10256 243a Street](https://www.zolo.ca/maple-ridge-real-estate/10256-243a-street) · Albion | $979,000 | 6.0 fit; detached with advertised self-contained 1-bed suite (separate entry, finished lower level); private fully fenced backyard with sundeck; 4 bed / 3.5 bath, 2,024 sqft, 2002; total ~$5,988/mo before rent, ~$5,163–$5,363/mo after 50% of modelled suite rent ($1,250–$1,650) — near the $5,000 target only if rented; $484/sqft, in line with the comparable median (+5.1%); Albion Park lead; listed Nov 3, 2026 (26 days on market) |
+
+Not selected this round: Langley 68-8217 204b Street ($788,000, R3181288 — fenced yard and low strata, but only 2 bedrooms); Maple Ridge 5-10372 240A Street ($779,700, R3182232 — 2026 new build; completion timing and new-build GST are not modelled); Surrey 17-2955 156 Street ($659,900, R3183131 — fenced backyard and the lowest total, but only 2 bedrooms and Grandview transit unmeasured); Langley 27137 35a Avenue ($1,175,000, R3185489 — detached with a legal 2-bed suite, but Aldergrove transit and the after-rent total sit well above target).
+
+## November 29 refresh follow-up priorities
+
+- P64 Cottonwood MR: verify catchment via the SD42 locator (Alexander Robinson / Thomas Haney leads only); yard exclusivity and strata documents still to verify.
+- P65 Walnut Grove: verify catchment via the SD35 locator (Topham / Walnut Grove Secondary leads only); 47 days on market — ask why it has not sold; total is close to the $5,000 ceiling.
+- P66 Queen Mary Park: verify catchment via the SD36 locator (Betty Huff / Queen Elizabeth leads only); 1997 build — condition and depreciation report need review.
+- P67 Albion: verify catchment via the SD42 locator (Alexander Robinson / Samuel Robertson Technical leads only); suite permit, tenancy and achievable rent are unverified — the after-rent total depends on them.
+- P48 Port Moody: pending at $803,000 (contract change Nov 6, 2026). P53 Clayton: pending at $779,500 (contract change Nov 12, 2026) — a former 7.0 fit leader. P57 Willoughby Heights: pending at $698,000 (contract change Nov 14, 2026). P50 Port Moody: terminated per live-browser check Nov 29, 2026; no close price shown.
+- P35 Pitt Meadows: strata fee still not credibly shown (EstateBlock lists Maintenance Fee 0 and Zolo's data block lists Association Fee 0 — left null, not $0); tax $4,967.97 (2024) confirmed.
+- P49 Port Moody: strata fee and taxes not shown on any source found Nov 29, 2026.
+
+## Scope limits
+
+P67's suite rent is an exploratory one-bedroom asking-rent sensitivity (R01/R02), not achieved rent; no rental income is assumed for the townhouse additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P64–P67. School safety, suite permits and live availability beyond Nov 29 remain unverified for all four additions; the catchments are listing leads only, not district-confirmed.
