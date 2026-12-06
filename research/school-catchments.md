@@ -75,6 +75,9 @@ Current means the proposed neighbourhood pathway for the current research year. 
 | [44-21535 88 Avenue](https://www.google.com/maps/search/?api=1&query=44-21535+88+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | [Topham Elementary](https://www.sd35.bc.ca/topham) → [Walnut Grove Secondary](https://www.sd35.bc.ca/wgss) | None established | Listing/nearby lead; verify | Not needed |
 | [54-13499 92 Avenue](https://www.google.com/maps/search/?api=1&query=54-13499+92+Avenue%2C+Surrey%2C+BC%2C+Canada) | [Betty Huff Elementary](https://www.surreyschools.ca/bettyhuff) → [Queen Elizabeth Secondary](https://www.surreyschools.ca/queene?id=1040) | None established | Listing/nearby lead; verify | Not needed |
 | [10256 243a Street](https://www.google.com/maps/search/?api=1&query=10256+243a+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | [Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) → [Samuel Robertson Technical Secondary](https://secondary.sd42.ca/srt/) | None established | Listing/nearby lead; verify | Not needed |
+| [88-19551 66 Avenue](https://www.google.com/maps/search/?api=1&query=88-19551+66+Avenue%2C+Surrey%2C+BC%2C+Canada) | [Katzie Elementary](https://www.surreyschools.ca/katzie) → [Lord Tweedsmuir Secondary](https://surreyschools.ca/tweeds/our-school) | None established | Listing/nearby lead; verify | Not needed |
+| [71-7938 209 Street](https://www.google.com/maps/search/?api=1&query=71-7938+209+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | [Lynn Fripps Elementary](https://www.sd35.bc.ca/lynnfripps) → [Langley Secondary](https://www.sd35.bc.ca/lss) | None established | Listing/nearby lead; verify | Not needed |
+| [20543 50a Avenue](https://www.google.com/maps/search/?api=1&query=20543+50a+Avenue%2C+Langley+City%2C+BC%2C+Canada) | [Blacklock Fine Arts Elementary](https://www.sd35.bc.ca/blacklock) → [Langley Secondary](https://www.sd35.bc.ca/lss) | None established | Listing/nearby lead; verify | Not needed |
 
 ## Evidence and unresolved issues
 
@@ -479,3 +482,21 @@ Listing/nearby school leads only, from the Zolo.ca listing page for this unit (B
 Listing/nearby school leads only, from the Zolo.ca listing page for this home (Alexander Robinson Elementary; Samuel Robertson Technical Secondary; Fort Langley Elementary and Meadowridge also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).
 
 [Official district locator/guidance](https://www.sd42.ca/school-locator/). [Property advertisement / school leads](https://www.zolo.ca/maple-ridge-real-estate/10256-243a-street) · [Official school identity: Alexander Robinson Elementary](http://elementary.sd42.ca/alexanderrobinson/) · [Official school identity: Samuel Robertson Technical Secondary](https://secondary.sd42.ca/srt/)
+
+### P68 — 88-19551 66 Avenue
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Katzie Elementary named in the ad; Hazelgrove Elementary, Latimer Road Elementary and Lord Tweedsmuir Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).
+
+[Official district locator/guidance](https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36). [Property advertisement / school leads](https://www.zolo.ca/surrey-real-estate/19551-66-avenue/88) · [Official school identity: Katzie Elementary](https://www.surreyschools.ca/katzie) · [Official school identity: Lord Tweedsmuir Secondary](https://surreyschools.ca/tweeds/our-school)
+
+### P69 — 71-7938 209 Street
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Lynn Fripps Elementary and Alex Hope Elementary named nearby; Langley Secondary lead). No district-confirmed address result, middle-school assignment, capacity or school safety conclusion.
+
+[Official district locator/guidance](https://www.sd35.bc.ca/school-locator). [Property advertisement / school leads](https://www.zolo.ca/langley-real-estate/7938-209-street/71) · [Official school identity: Lynn Fripps Elementary](https://www.sd35.bc.ca/lynnfripps) · [Official school identity: Langley Secondary](https://www.sd35.bc.ca/lss)
+
+### P70 — 20543 50a Avenue
+
+Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Blacklock Fine Arts Elementary, Douglas Park Community Elementary and Alex Hope Elementary named nearby; the listing's nearby list also named Brookswood Secondary, while Langley Secondary is the City-family lead — the secondary lead conflicts and needs the locator). No district-confirmed address result, middle-school assignment, capacity or school safety conclusion.
+
+[Official district locator/guidance](https://www.sd35.bc.ca/school-locator). [Property advertisement / school leads](https://www.zolo.ca/langley-real-estate/20543-50a-avenue) · [Official school identity: Blacklock Fine Arts Elementary](https://www.sd35.bc.ca/blacklock) · [Official school identity: Langley Secondary](https://www.sd35.bc.ca/lss)

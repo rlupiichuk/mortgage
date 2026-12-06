@@ -10,10 +10,10 @@
         "Secondary pathway is expected to change from R.E. Mountain to Emery Dosdall in September 2027; verify current district rules.",
         "Obtain depreciation report, fee inclusions and yard dimensions; check exposure near 80 Avenue/208 Street."
       ],
-      "market_fit_pct": -11.3,
+      "market_fit_pct": -10.6,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $423/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -11.3%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $423/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -10.6%)."
     },
     "P04": {
       "score": 6.0,
@@ -25,10 +25,10 @@
         "208 Street is an arterial: unit 9’s exact position and yard buffering could decide fit.",
         "Floor area differs across sources (1,686 vs 1,695 sqft); confirm strata fee and depreciation report."
       ],
-      "market_fit_pct": -2.1,
+      "market_fit_pct": -1.4,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $466/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -2.1%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $466/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -1.4%)."
     },
     "P02": {
       "score": 5.5,
@@ -66,7 +66,7 @@
       "score": 5.0,
       "label": "Conditional smaller-home option",
       "strengths": "Total monthly planning estimate ~$3,971/mo, within the $5,000 total target (mortgage ~$2,548); fenced yard and nearby park lead. Elementary academic indicator 6.4/10 offers a reasonable academic lead.",
-      "concerns": "Only two bedrooms; 20 Avenue traffic exposure and shared duplex obligations remain unresolved. No-fee estimate is not proof of no shared costs. School safety is unproven; transit roughly 85–120 minutes.",
+      "concerns": "Only two bedrooms; 20 Avenue traffic exposure and shared duplex obligations remain unresolved. No-fee estimate is not proof of no shared costs. School safety is unproven; transit roughly 85–120 minutes. Now pending — Zolo shows status Pending with a $685,000 close price, contract status change Nov 25, 2026 (checked Dec 6, 2026) — retained as a priced comparable.",
       "confidence": "Low",
       "important_notes": [
         "Only two bedrooms.",
@@ -136,10 +136,10 @@
         "Verify suite permits and tenancy; total after modelled rent ~$5,968–$6,006/mo is above the $5,000 total target.",
         "Surrey crime series are affected by the police-service transition."
       ],
-      "market_fit_pct": 7.5,
+      "market_fit_pct": 4.9,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "detached with advertised existing suites, all cities (n=4)",
-      "market_fit_note": "Asking $507/sqft vs $472/sqft median for detached with advertised existing suites, all cities (n=4, +7.5%)."
+      "market_fit_basis": "detached with advertised existing suites, all cities (n=5)",
+      "market_fit_note": "Asking $507/sqft vs $484/sqft median for detached with advertised existing suites, all cities (n=5, +4.9%)."
     },
     "P10": {
       "score": 3.0,
@@ -226,10 +226,10 @@
       "important_notes": [
         "Only two bedrooms; long transit and unverified school safety are meaningful tradeoffs. Check garage dimensions, yard boundaries and strata documents."
       ],
-      "market_fit_pct": -0.8,
+      "market_fit_pct": 0.0,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $473/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -0.8%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $473/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +0.0%)."
     },
     "P16": {
       "score": 6.5,
@@ -240,20 +240,21 @@
       "important_notes": [
         "School safety remains unproven, commute is long, and older strata/depreciation and unit exposure require review."
       ],
-      "market_fit_pct": -3.8,
+      "market_fit_pct": -3.0,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $458/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -3.8%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $458/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -3.0%)."
     },
     "P17": {
       "score": 5.5,
       "label": "Outdoor/commute candidate; academic tradeoff",
-      "strengths": "Three bedrooms, advertised fenced yard and access to Gates Park; total monthly planning estimate ~$4,757/mo, just within the $5,000 total target.",
+      "strengths": "Three bedrooms, advertised fenced yard and access to Gates Park; total monthly planning estimate ~$4,756/mo, just within the $5,000 total target.",
       "concerns": "Central elementary indicator is 3.9/10. Strata fee is relatively high, and exact school assignment, safety and unit exposure need review.",
       "confidence": "Low",
       "important_notes": [
         "Central elementary indicator is 3.9/10. Strata fee is relatively high, and exact school assignment, safety and unit exposure need review.",
-        "Rough park walking range crosses the 30-minute target; verify a practical entrance/route."
+        "Rough park walking range crosses the 30-minute target; verify a practical entrance/route.",
+        "Open house Sun Dec 6, 2026, 1-3pm."
       ],
       "market_fit_pct": -1.3,
       "market_fit_tier": "In line with comparable asking prices",
@@ -344,10 +345,10 @@
       "important_notes": [
         "Older strata with pool/clubhouse creates repair/levy questions; $508 fees and one open stall. School assignment conflicts with aggregator labels, and safety must be established."
       ],
-      "market_fit_pct": -15.9,
+      "market_fit_pct": -14.9,
       "market_fit_tier": "Below comparable asking prices",
       "market_fit_basis": "Langley City resale townhouses (n=4)",
-      "market_fit_note": "Asking $402/sqft vs $478/sqft median for Langley City resale townhouses (n=4, -15.9%)."
+      "market_fit_note": "Asking $402/sqft vs $472/sqft median for Langley City resale townhouses (n=4, -14.9%)."
     },
     "P24": {
       "score": 4.5,
@@ -359,10 +360,10 @@
         "Only two bedrooms and yard is unverified. Confirm exact unit details, garage layout, school assignment/safety and 192 Street buffering; older advertisements show $674,880.",
         "Rough park walking range crosses the 30-minute target; verify a practical entrance/route."
       ],
-      "market_fit_pct": 13.2,
+      "market_fit_pct": 14.7,
       "market_fit_tier": "Above comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $580/sqft vs $512/sqft median for Surrey resale townhouses (n=6, +13.2%)."
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $580/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +14.7%)."
     },
     "P25": {
       "score": 5.5,
@@ -373,10 +374,10 @@
       "important_notes": [
         "Listing-labelled elementary indicator 3.3/10 and school safety need close attention. Tandem parking, rooftop maintenance and actual road exposure require review; future SkyTrain is not current service."
       ],
-      "market_fit_pct": 8.3,
+      "market_fit_pct": 9.6,
       "market_fit_tier": "In line with comparable asking prices",
       "market_fit_basis": "Langley City resale townhouses (n=4)",
-      "market_fit_note": "Asking $517/sqft vs $478/sqft median for Langley City resale townhouses (n=4, +8.3%)."
+      "market_fit_note": "Asking $517/sqft vs $472/sqft median for Langley City resale townhouses (n=4, +9.6%)."
     },
     "P26": {
       "score": 5.5,
@@ -389,10 +390,10 @@
         "Year built 2006 is confirmed from the strawhomes listing index for R3152853; complex built 2005-2006.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 5.2,
+      "market_fit_pct": 6.1,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $501/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +5.2%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $501/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +6.1%)."
     },
     "P27": {
       "score": 6.5,
@@ -405,10 +406,10 @@
         "Asking price is not a sale price.",
         "Price change Sep 25, 2026: -$10,000 (implied original $849,000). A stale duplicate listing shows the same unit at $948,000 under old MLS R3117232 — not a price rise; the listing went pending Nov 15, 2026 (close $825,000); it was R3161671 at $839,000."
       ],
-      "market_fit_pct": 26.5,
+      "market_fit_pct": 27.5,
       "market_fit_tier": "Above comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $603/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +26.5%). Price change Sep 25, 2026: -$10,000."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $603/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +27.5%). Price change Sep 25, 2026: -$10,000."
     },
     "P28": {
       "score": 6.0,
@@ -422,10 +423,10 @@
         "Price reduced to $749,900 on Nov 22, 2026 (was $774,900; cut $25,000).",
         "Floor area conflicts across sources (Redfin 1,294 sqft vs Zolo/vancouvernashdom/EstateBlock 1,477 sqft — record keeps 1,477)."
       ],
-      "market_fit_pct": 6.6,
+      "market_fit_pct": 7.4,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $508/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +6.6%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $508/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +7.4%)."
     },
     "P29": {
       "score": 6.0,
@@ -438,26 +439,26 @@
         "Mortgage-only ~$2,837/mo; total monthly planning estimate ~$4,092/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 17.7,
+      "market_fit_pct": 18.7,
       "market_fit_tier": "Above comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $561/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +17.7%). 59 days on market."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $561/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +18.7%). 59 days on market."
     },
     "P30": {
       "score": 6.0,
       "label": "Promising — largest floor area, highest strata",
-      "strengths": "Largest floor area in the batch (1,710 sqft); 2020 build; end unit; fenced yard plus patio plus rooftop deck; double tandem garage; Langley City location with Douglas Park (inclusive playground, seasonal spray park) roughly 8-16 min walk; listed Oct 15, 2026. Price cut $20,900 (Nov 3) to $749,000.",
-      "concerns": "Highest strata fee in the batch ($443/mo); taxes $3,702 (2026); total monthly planning estimate ~$4,245/mo at 4.75%/25yr with $250k down — within the $5,000 total target; Nicomekl Elementary has no verified Fraser Institute 2023/24 score; 2 of the 4 baths are partial; catchment and school safety unverified.",
+      "strengths": "Largest floor area in the batch (1,710 sqft); 2020 build; end unit; fenced yard plus patio plus rooftop deck; double tandem garage; Langley City location with Douglas Park (inclusive playground, seasonal spray park) roughly 8-16 min walk; listed Oct 15, 2026. Price cuts: $20,900 (Nov 3) to $749,000, then $19,100 (Dec 1) to $729,900.",
+      "concerns": "Highest strata fee in the batch ($443/mo); taxes $3,702 (2026); total monthly planning estimate ~$4,129/mo at 4.75%/25yr with $250k down — within the $5,000 total target; Nicomekl Elementary has no verified Fraser Institute 2023/24 score; 2 of the 4 baths are partial; catchment and school safety unverified.",
       "confidence": "Low",
       "important_notes": [
         "Tax year confirmed 2026 ($3,702) from Zolo Nov 8, 2026.",
         "Mortgage-only ~$2,832/mo; total monthly planning estimate ~$4,245/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": -8.3,
+      "market_fit_pct": -9.6,
       "market_fit_tier": "In line with comparable asking prices",
       "market_fit_basis": "Langley City resale townhouses (n=4)",
-      "market_fit_note": "Asking $438/sqft vs $478/sqft median for Langley City resale townhouses (n=4, -8.3%)."
+      "market_fit_note": "Asking $427/sqft vs $472/sqft median for Langley City resale townhouses (n=4, -9.6%)."
     },
     "P31": {
       "score": 7.0,
@@ -600,10 +601,10 @@
         "Mortgage-only ~$2,979/mo; total monthly planning estimate ~$4,230/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 7.8,
+      "market_fit_pct": 9.3,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $552/sqft vs $512/sqft median for Surrey resale townhouses (n=6, +7.8%). 88 days on market; price cut $20,000 on Sep 21, 2026."
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $552/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +9.3%). 88 days on market; price cut $20,000 on Sep 21, 2026."
     },
     "P40": {
       "score": 7.0,
@@ -616,10 +617,10 @@
         "Mortgage-only ~$2,979/mo; total monthly planning estimate ~$4,273/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": -1.3,
+      "market_fit_pct": 0.0,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $506/sqft vs $512/sqft median for Surrey resale townhouses (n=6, -1.3%). 15 days on market."
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $506/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +0.0%). 15 days on market."
     },
     "P41": {
       "score": 6.0,
@@ -667,10 +668,10 @@
         "Mortgage-only ~$2,077/mo; total monthly planning estimate ~$3,305/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 1.8,
+      "market_fit_pct": 2.6,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $485/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +1.8%). 55 days on market."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $485/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +2.6%). 55 days on market."
     },
     "P44": {
       "score": 5.0,
@@ -797,10 +798,10 @@
         "Verify SD35 catchment via the district locator before relying on school leads.",
         "Confirm yard exclusivity and strata documents; 207 Street complex exposure unmeasured."
       ],
-      "market_fit_pct": -13.1,
+      "market_fit_pct": -12.4,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $414/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -13.1%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $414/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -12.4%)."
     },
     "P52": {
       "score": 6.0,
@@ -812,10 +813,10 @@
         "Verify SD35 catchment via the district locator before relying on school leads.",
         "Confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": -11.8,
+      "market_fit_pct": -11.1,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $420/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -11.8%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $420/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -11.1%)."
     },
     "P53": {
       "score": 7.0,
@@ -827,10 +828,10 @@
         "Catchment district-confirmed Nov 3, 2026 (Regent Road Elementary / École Salish Secondary) via the SD36 Baragar locator.",
         "Confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": -27.0,
+      "market_fit_pct": -26.0,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $374/sqft vs $512/sqft median for Surrey resale townhouses (n=6, -27.0%)."
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $374/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -26.0%)."
     },
     "P54": {
       "score": 7.0,
@@ -888,10 +889,10 @@
         "Catchment district-confirmed Nov 8, 2026 (R.C. Garnett Elementary / Peter Ewart Middle / R.E. Mountain Secondary) via the SD35 Baragar locator.",
         "Confirm yard exclusivity and strata documents; 68 Avenue complex exposure unmeasured."
       ],
-      "market_fit_pct": 3.5,
+      "market_fit_pct": 4.3,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $493/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +3.5%). 57 days on market; price cut $40,000 on Oct 7, 2026. Zolo home-value estimate $705,763 vs $698,800 asking (-1.0%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $493/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +4.3%). 57 days on market; price cut $40,000 on Oct 7, 2026. Zolo home-value estimate $705,763 vs $698,800 asking (-1.0%)."
     },
     "P58": {
       "score": 6.5,
@@ -903,10 +904,10 @@
         "Catchment district-confirmed Nov 15, 2026 (Douglas Park Community Elementary / H.D. Stafford Middle / Langley Secondary) via the SD35 Baragar locator.",
         "Confirm yard exclusivity and strata documents; complex exposure unmeasured."
       ],
-      "market_fit_pct": 22.0,
+      "market_fit_pct": 23.4,
       "market_fit_tier": "Above comparable asking prices",
       "market_fit_basis": "Langley City resale townhouses (n=4)",
-      "market_fit_note": "Asking $583/sqft vs $478/sqft median for Langley City resale townhouses (n=4, +22.0%)."
+      "market_fit_note": "Asking $583/sqft vs $472/sqft median for Langley City resale townhouses (n=4, +23.4%)."
     },
     "P59": {
       "score": 6.5,
@@ -918,10 +919,10 @@
         "Catchment district-confirmed Nov 15, 2026 (R.C. Garnett Elementary / Peter Ewart Middle / R.E. Mountain Secondary) via the SD35 Baragar locator.",
         "Confirm yard exclusivity and strata documents; confirm the open-house time before attending."
       ],
-      "market_fit_pct": -20.5,
+      "market_fit_pct": -19.9,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $379/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, -20.5%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $379/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -19.9%)."
     },
     "P60": {
       "score": 6.0,
@@ -951,10 +952,10 @@
         "Open house Nov 22, 2:00-4:00 pm.",
         "Confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": -10.6,
-      "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $458/sqft vs $512/sqft median for Surrey resale townhouses (n=6, -10.6%)."
+      "market_fit_pct": -9.4,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $458/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -9.4%)."
     },
     "P62": {
       "score": 6.5,
@@ -1007,17 +1008,18 @@
     "P65": {
       "score": 6.0,
       "label": "Promising — 4-bed Walnut Grove, total near ceiling",
-      "strengths": "Total monthly planning estimate ~$4,854/mo, within the $5,000 total target; 4 bed / 3.5 bath, 1,768 sqft (2005 build); fenced private yard plus kitchen balcony; $480/sqft; double garage; Walnut Grove Community Park lead (~10-18 min walk).",
-      "concerns": "Total is close to the $5,000 ceiling, so a rate or fee increase could push it over; 47 days on market — ask why it has not sold; school safety unproven; catchment not district-confirmed (Topham / Walnut Grove Secondary leads only); transit time unmeasured; yard exclusivity and strata documents unverified.",
+      "strengths": "Total monthly planning estimate ~$4,708/mo, within the $5,000 total target; 4 bed / 3.5 bath, 1,768 sqft (2005 build); fenced private yard plus kitchen balcony; $467/sqft; double garage; Walnut Grove Community Park lead (~10-18 min walk).",
+      "concerns": "Price cut $24,000 (Nov 30) to $825,000; total ~$4,708/mo is now further from the $5,000 ceiling; ~54 days on market — ask why it has not sold; school safety unproven; catchment not district-confirmed (Topham / Walnut Grove Secondary leads only); transit time unmeasured; yard exclusivity and strata documents unverified.",
       "confidence": "Low",
       "important_notes": [
         "Listed Oct 13, 2026.",
-        "Confirm catchment via the SD35 locator; confirm yard exclusivity and strata documents."
+        "Confirm catchment via the SD35 locator; confirm yard exclusivity and strata documents.",
+        "Price cut $24,000 on Nov 30, 2026 to $825,000."
       ],
-      "market_fit_pct": 0.8,
+      "market_fit_pct": -1.3,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Township of Langley resale townhouses (n=14)",
-      "market_fit_note": "Asking $480/sqft vs $476/sqft median for Township of Langley resale townhouses (n=14, +0.8%)."
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $467/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, -1.3%)."
     },
     "P66": {
       "score": 6.0,
@@ -1029,10 +1031,10 @@
         "Listed Nov 16, 2026.",
         "Confirm catchment via the SD36 locator; confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": 1.3,
+      "market_fit_pct": 2.7,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=6)",
-      "market_fit_note": "Asking $519/sqft vs $512/sqft median for Surrey resale townhouses (n=6, +1.3%)."
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $519/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +2.7%)."
     },
     "P67": {
       "score": 6.0,
@@ -1048,6 +1050,51 @@
       "market_fit_tier": "In line with comparable asking prices",
       "market_fit_basis": "Maple Ridge detached with advertised existing suites (n=3)",
       "market_fit_note": "Asking $484/sqft vs $460/sqft median for Maple Ridge detached with advertised existing suites (n=3, +5.1%)."
+    },
+    "P68": {
+      "score": 6.5,
+      "label": "Promising — 4-bed Clayton, fenced yard, double garage",
+      "strengths": "Total monthly planning estimate ~$4,079/mo, within the $5,000 total target; 4 bed / 2.5 bath, 1,533 sqft (2008 build); large fully fenced yard (advertised); $479/sqft; true double garage; end unit; Starr Park lead (~4-10 min walk).",
+      "concerns": "School safety unproven; catchment not district-confirmed (Katzie / Lord Tweedsmuir leads only); transit time unmeasured; yard exclusivity and strata documents unverified; 2008 build — condition and depreciation report need review.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Nov 24, 2026.",
+        "Confirm catchment via the SD36 locator; confirm yard exclusivity and strata documents."
+      ],
+      "market_fit_pct": -5.2,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "Surrey resale townhouses (n=7)",
+      "market_fit_note": "Asking $479/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -5.2%)."
+    },
+    "P69": {
+      "score": 6.5,
+      "label": "Promising — fresh Willoughby listing, low total",
+      "strengths": "Total monthly planning estimate ~$3,939/mo, within the $5,000 total target; fenced backyard with garage access (advertised); 3 bed / 2 bath, 1,375 sqft (2011 build); $527/sqft; tandem garage plus full-sized driveway; Yorkson Community Park lead (~10-18 min walk); listed Nov 30, 2026 — fresh to market.",
+      "concerns": "School safety unproven; catchment not district-confirmed (Lynn Fripps / Langley Secondary leads only); transit time unmeasured; yard exclusivity and strata documents unverified; smaller floor area; tandem garage.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Nov 30, 2026.",
+        "Confirm catchment via the SD35 locator; confirm yard exclusivity and strata documents."
+      ],
+      "market_fit_pct": 11.6,
+      "market_fit_tier": "Above comparable asking prices",
+      "market_fit_basis": "Township of Langley resale townhouses (n=15)",
+      "market_fit_note": "Asking $527/sqft vs $473/sqft median for Township of Langley resale townhouses (n=15, +11.6%)."
+    },
+    "P70": {
+      "score": 5.0,
+      "label": "Conditional — detached with advertised permitted suite, above target",
+      "strengths": "Advertised city-permitted 2-bed suite with separate entrance, claimed rented at $1,750/month (unverified); flat fenced backyard on a 6,339 sqft lot; 6 bed / 4 bath, 2,179 sqft (1977 build, 2021/22 renovation claimed); $505/sqft; City Park lead (~4-9 min walk).",
+      "concerns": "Total monthly planning estimate ~$6,861/mo before rent, ~$5,936-$6,111/mo after 50% of modelled two-bedroom suite rent ($1,500-$1,850) — above the $5,000 total target even if rented; suite permit, tenancy and achievable rent unverified; 1977 build — condition review needed despite claimed renovation; school safety unproven; catchment not district-confirmed (Blacklock Fine Arts / Langley Secondary leads only); transit time unmeasured; no garage established.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Nov 30, 2026.",
+        "Confirm catchment via the SD35 locator; verify suite permit/tenancy and achievable rent before counting any income."
+      ],
+      "market_fit_pct": 4.4,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "detached with advertised existing suites, all cities (n=5)",
+      "market_fit_note": "Asking $505/sqft vs $484/sqft median for detached with advertised existing suites, all cities (n=5, +4.4%)."
     }
   }
 }

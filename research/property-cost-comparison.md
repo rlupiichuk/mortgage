@@ -22,9 +22,9 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P04 | [9-8968 208 Street](https://www.google.com/maps/search/?api=1&query=9-8968+208+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $786,000 | $3,042 | $481 | $2,912 | $3,766 | $4,443 | $4,443 | not modelled |
 | P05 | [94-8068 207 Street](https://www.google.com/maps/search/?api=1&query=94-8068+207+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $799,800 | $3,120 | $400 | $3,092 | $3,778 | $4,461 | $4,461 | not modelled |
 | P06 | [15669 20 Avenue](https://www.google.com/maps/search/?api=1&query=15669+20+Avenue%2C+Surrey%2C+BC%2C+Canada) | $699,000 | $2,548 | unknown | $3,483 | unknown | $3,971 | $3,971 | not modelled |
-| P07 | [24222 103 Avenue](https://www.google.com/maps/search/?api=1&query=24222+103+Avenue%2C+Maple+Ridge%2C+BC%2C+Canada) | $1,039,000 | $4,477 | $0 | $6,970 | $5,058 | $6,474 | $5,649–$5,849 | $3,240–$3,540 |
+| P07 | [24222 103 Avenue](https://www.google.com/maps/search/?api=1&query=24222+103+Avenue%2C+Maple+Ridge%2C+BC%2C+Canada) | $1,039,000 | $4,477 | $0 | $7,379 | $5,092 | $6,508 | $5,683–$5,883 | $3,240–$3,540 |
 | P08 | [12326 Aurora Street](https://www.google.com/maps/search/?api=1&query=12326+Aurora+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $1,059,000 | $4,591 | $0 | $5,879 | $5,081 | $6,513 | $5,688–$5,888 | $3,353–$3,653 |
-| P09 | [6926 190 Street](https://www.google.com/maps/search/?api=1&query=6926+190+Street%2C+Surrey%2C+BC%2C+Canada) | $1,099,000 | $4,818 | $0 | $5,065 | $5,240 | $6,706 | $5,968–$6,006 | $3,711–$3,768 |
+| P09 | [6926 190 Street](https://www.google.com/maps/search/?api=1&query=6926+190+Street%2C+Surrey%2C+BC%2C+Canada) | $1,099,000 | $4,818 | $0 | $5,066 | $5,240 | $6,706 | $5,968–$6,006 | $3,711–$3,768 |
 | P10 | [27191 28A Avenue](https://www.google.com/maps/search/?api=1&query=27191+28A+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $999,000 | $4,250 | $0 | $4,503 | $4,625 | $6,008 | $6,008 | not modelled |
 | P11 | [20030 48 Avenue](https://www.google.com/maps/search/?api=1&query=20030+48+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $1,199,000 | $5,385 | $0 | $5,867 | $5,874 | $7,423 | $7,423 | not modelled |
 | P12 | [4536 208 Street](https://www.google.com/maps/search/?api=1&query=4536+208+Street%2C+Langley+City%2C+BC%2C+Canada) | $1,099,000 | $4,818 | $0 | $5,336 | $5,262 | $6,728 | $6,728 | not modelled |
@@ -32,20 +32,20 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P14 | [42-19141 124 Avenue](https://www.google.com/maps/search/?api=1&query=42-19141+124+Avenue%2C+Pitt+Meadows%2C+BC%2C+Canada) | $733,000 | $2,741 | $397 | $4,905 | $3,547 | $4,202 | $4,202 | not modelled |
 | P15 | [14-22128 48A Avenue](https://www.google.com/maps/search/?api=1&query=14-22128+48A+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $795,000 | $3,093 | $357 | $3,063 | $3,705 | $4,386 | $4,386 | not modelled |
 | P16 | [114-21928 48th Avenue](https://www.google.com/maps/search/?api=1&query=114-21928+48th+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $749,000 | $2,832 | $463 | $2,922 | $3,538 | $4,200 | $4,200 | not modelled |
-| P17 | [35-2450 Lobb Avenue](https://www.google.com/maps/search/?api=1&query=35-2450+Lobb+Avenue%2C+Port+Coquitlam%2C+BC%2C+Canada) | $824,900 | $3,262 | $523 | $3,334 | $4,063 | $4,757 | $4,757 | not modelled |
+| P17 | [35-2450 Lobb Avenue](https://www.google.com/maps/search/?api=1&query=35-2450+Lobb+Avenue%2C+Port+Coquitlam%2C+BC%2C+Canada) | $824,800 | $3,262 | $523 | $3,334 | $4,062 | $4,756 | $4,756 | not modelled |
 | P18 | [109-550 Seaborne Place](https://www.google.com/maps/search/?api=1&query=109-550+Seaborne+Place%2C+Port+Coquitlam%2C+BC%2C+Canada) | $749,900 | $2,837 | $600 | $2,863 | $3,675 | $4,082 | $4,082 | not modelled |
 | P19 | [3-98 Begin Street](https://www.google.com/maps/search/?api=1&query=3-98+Begin+Street%2C+Coquitlam%2C+BC%2C+Canada) | $839,000 | $3,342 | $422 | $2,843 | $4,002 | $4,701 | $4,701 | not modelled |
 | P20 | [2-2990 Mariner Way](https://www.google.com/maps/search/?api=1&query=2-2990+Mariner+Way%2C+Coquitlam%2C+BC%2C+Canada) | $849,000 | $3,399 | $539 | $3,169 | $4,202 | $4,906 | $4,906 | not modelled |
 | P21 | [11-23986 104 Avenue](https://www.google.com/maps/search/?api=1&query=11-23986+104+Avenue%2C+Maple+Ridge%2C+BC%2C+Canada) | $699,900 | $2,553 | $375 | $4,687 | $3,319 | $3,961 | $3,961 | not modelled |
 | P22 | [38-11851 232 Street](https://www.google.com/maps/search/?api=1&query=38-11851+232+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $769,900 | $2,950 | $377 | $4,126 | $3,671 | $4,342 | $4,342 | not modelled |
 | P23 | [77-20350 53 Avenue](https://www.google.com/maps/search/?api=1&query=77-20350+53+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $479,900 | $1,305 | $508 | $2,086 | $1,986 | $2,536 | $2,536 | not modelled |
-| P24 | [11-6555 192A Street](https://www.google.com/maps/search/?api=1&query=11-6555+192A+Street%2C+Surrey%2C+BC%2C+Canada) | $634,880 | $2,184 | $305 | $3,109 | $2,748 | $3,363 | $3,363 | not modelled |
+| P24 | [11-6555 192A Street](https://www.google.com/maps/search/?api=1&query=11-6555+192A+Street%2C+Surrey%2C+BC%2C+Canada) | $634,880 | $2,184 | $305 | $3,109 | $2,749 | $3,363 | $3,363 | not modelled |
 | P25 | [49-19760 55 Avenue](https://www.google.com/maps/search/?api=1&query=49-19760+55+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $745,000 | $2,809 | $386 | $3,149 | $3,457 | $4,118 | $4,118 | not modelled |
 | P26 | [37-20449 66 Avenue](https://www.google.com/maps/search/?api=1&query=37-20449+66+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $734,900 | $2,752 | $332 | $2,930 | $3,327 | $3,983 | $3,983 | not modelled |
 | P27 | [17-8120 200a Street](https://www.google.com/maps/search/?api=1&query=17-8120+200a+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $839,000 | $3,342 | $337 | $3,610 | $3,980 | $4,680 | $4,680 | not modelled |
 | P28 | [32-9525 204 Street](https://www.google.com/maps/search/?api=1&query=32-9525+204+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $749,900 | $2,837 | $422 | $3,020 | $3,511 | $4,173 | $4,173 | not modelled |
 | P29 | [51-4967 220 Street](https://www.google.com/maps/search/?api=1&query=51-4967+220+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $749,900 | $2,837 | $382 | $2,528 | $3,429 | $4,092 | $4,092 | not modelled |
-| P30 | [29-5515 199a Street](https://www.google.com/maps/search/?api=1&query=29-5515+199a+Street%2C+Langley+City%2C+BC%2C+Canada) | $749,000 | $2,832 | $443 | $3,702 | $3,583 | $4,245 | $4,245 | not modelled |
+| P30 | [29-5515 199a Street](https://www.google.com/maps/search/?api=1&query=29-5515+199a+Street%2C+Langley+City%2C+BC%2C+Canada) | $729,900 | $2,723 | $443 | $3,702 | $3,475 | $4,129 | $4,129 | not modelled |
 | P31 | [13-621 Langside Avenue](https://www.google.com/maps/search/?api=1&query=13-621+Langside+Avenue%2C+Coquitlam%2C+BC%2C+Canada) | $889,900 | $3,631 | $371 | $3,093 | $4,260 | $4,981 | $4,981 | not modelled |
 | P32 | [112-1225 Mitchell Street](https://www.google.com/maps/search/?api=1&query=112-1225+Mitchell+Street%2C+Coquitlam%2C+BC%2C+Canada) | $899,000 | $3,683 | $318 | $3,592 | $4,300 | $5,025 | $5,025 | not modelled |
 | P33 | [17-2560 Pitt River Road](https://www.google.com/maps/search/?api=1&query=17-2560+Pitt+River+Road%2C+Port+Coquitlam%2C+BC%2C+Canada) | $870,000 | $3,518 | $296 | $3,199 | $4,081 | $4,793 | $4,793 | not modelled |
@@ -80,9 +80,12 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P62 | [11-11875 210 Street](https://www.google.com/maps/search/?api=1&query=11-11875+210+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $669,999 | $2,383 | $375 | $3,560 | $3,055 | $3,684 | $3,684 | not modelled |
 | P63 | [30-21801 Dewdney Trunk Road](https://www.google.com/maps/search/?api=1&query=30-21801+Dewdney+Trunk+Road%2C+Maple+Ridge%2C+BC%2C+Canada) | $690,000 | $2,497 | $369 | $5,079 | $3,289 | $3,927 | $3,927 | not modelled |
 | P64 | [57-11252 Cottonwood Drive](https://www.google.com/maps/search/?api=1&query=57-11252+Cottonwood+Drive%2C+Maple+Ridge%2C+BC%2C+Canada) | $768,000 | $2,939 | $346 | $4,361 | $3,649 | $4,319 | $4,319 | not modelled |
-| P65 | [44-21535 88 Avenue](https://www.google.com/maps/search/?api=1&query=44-21535+88+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $849,000 | $3,399 | $496 | $3,060 | $4,150 | $4,854 | $4,854 | not modelled |
+| P65 | [44-21535 88 Avenue](https://www.google.com/maps/search/?api=1&query=44-21535+88+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $825,000 | $3,263 | $496 | $3,060 | $4,014 | $4,708 | $4,708 | not modelled |
 | P66 | [54-13499 92 Avenue](https://www.google.com/maps/search/?api=1&query=54-13499+92+Avenue%2C+Surrey%2C+BC%2C+Canada) | $775,000 | $2,979 | $481 | $3,594 | $3,759 | $4,432 | $4,432 | not modelled |
 | P67 | [10256 243a Street](https://www.google.com/maps/search/?api=1&query=10256+243a+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $979,000 | $4,137 | $0 | $5,828 | $4,622 | $5,988 | $5,163–$5,363 | $2,899–$3,199 |
+| P68 | [88-19551 66 Avenue](https://www.google.com/maps/search/?api=1&query=88-19551+66+Avenue%2C+Surrey%2C+BC%2C+Canada) | $735,000 | $2,752 | $405 | $3,190 | $3,423 | $4,079 | $4,079 | not modelled |
+| P69 | [71-7938 209 Street](https://www.google.com/maps/search/?api=1&query=71-7938+209+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $725,000 | $2,695 | $353 | $2,857 | $3,286 | $3,939 | $3,939 | not modelled |
+| P70 | [20543 50a Avenue](https://www.google.com/maps/search/?api=1&query=20543+50a+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $1,099,900 | $4,823 | $0 | $6,863 | $5,395 | $6,861 | $5,936–$6,111 | $3,435–$3,698 |
 
 ## Mortgage sensitivity
 

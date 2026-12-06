@@ -1357,6 +1357,66 @@
       "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
       "status": "Park lead researched; entrance/access/crossing controls require confirmation",
       "checked_on": "2026-11-29"
+    },
+    "P68": {
+      "name": "Starr Park",
+      "address": "19333 66 Ave, Surrey, BC",
+      "url": "https://www.surrey.ca/parks-recreation/parks/starr-park",
+      "features": [
+        "Playground",
+        "Walking paths"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        4,
+        10
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-12-06"
+    },
+    "P69": {
+      "name": "Yorkson Community Park",
+      "address": null,
+      "url": "https://facilities.tol.ca/Home/Detail?Id=67a3675f-bad8-439f-93d8-58289780ab3c",
+      "features": [
+        "Play area",
+        "Pump track",
+        "Sports fields",
+        "Spray park"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        10,
+        18
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-12-06"
+    },
+    "P70": {
+      "name": "City Park",
+      "address": "207 Street between 48 Ave & 51 Ave, Langley City, BC",
+      "url": "https://www.langleycity.ca/parks-recreation/parks-trails/city-park",
+      "features": [
+        "Dinosaur-themed playground",
+        "Children's waterpark (seasonal)",
+        "Outdoor pool (seasonal)",
+        "Ball diamonds",
+        "Picnic shelters",
+        "Washrooms"
+      ],
+      "walk_minutes": null,
+      "distance_m": null,
+      "walk_range_minutes": [
+        4,
+        9
+      ],
+      "walk_method": "Rough geocoded proximity estimate at family pace; not a network route",
+      "status": "Park lead researched; entrance/access/crossing controls require confirmation",
+      "checked_on": "2026-12-06"
     }
   },
   "crime_source": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006301",

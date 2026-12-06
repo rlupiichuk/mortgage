@@ -233,3 +233,30 @@ Not selected this round: Langley 68-8217 204b Street ($788,000, R3181288 — fen
 ## Scope limits
 
 P67's suite rent is an exploratory one-bedroom asking-rent sensitivity (R01/R02), not achieved rent; no rental income is assumed for the townhouse additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P64–P67. School safety, suite permits and live availability beyond Nov 29 remain unverified for all four additions; the catchments are listing leads only, not district-confirmed.
+
+# Ninth expansion: December 6 refresh additions (P68–P70)
+
+Added P68–P70 on 2026-12-06 in the weekly refresh. One home left the active comparison this round (P06 pending at $685,000 — see the research log); three additions keep the sample fresh and add a second Langley City detached-with-suite example. Two resale townhouses with advertised fenced yards and one detached house with an advertised city-permitted suite, all verified Active on Zolo.ca on 2026-12-06. The sample is now 70 homes, with 48 active candidates. No new fit leaders: P68 and P69 score 6.5/10, P70 scores 5.0/10; the leaders remain P31, P40 and P54 at 7.0/10, none scores above 7.0.
+
+| ID | Address | Asking | Note |
+|---|---|---:|---|
+| P68 | [88-19551 66 Avenue](https://www.zolo.ca/surrey-real-estate/19551-66-avenue/88) · Clayton | $735,000 | 6.5 fit; 4-bed end unit, large fully fenced yard; 2.5 bath, 1,533 sqft, 2008; total ~$4,079/mo, within target; $479/sqft; true double garage; Starr Park lead; listed Nov 24, 2026 (~12 days on market) |
+| P69 | [71-7938 209 Street](https://www.zolo.ca/langley-real-estate/7938-209-street/71) · Willoughby Heights | $725,000 | 6.5 fit; fenced backyard with garage access; 3 bed / 2 bath, 1,375 sqft, 2011; total ~$3,939/mo, within target; $527/sqft; tandem garage plus full-sized driveway; Yorkson Community Park lead; listed Nov 30, 2026 (~6 days on market) |
+| P70 | [20543 50a Avenue](https://www.zolo.ca/langley-real-estate/20543-50a-avenue) · Blacklock, Langley City | $1,099,900 | 5.0 fit; detached with advertised city-permitted 2-bed suite claimed rented at $1,750/month (unverified); flat fenced backyard, 6,339 sqft lot; 6 bed / 4 bath, 2,179 sqft, 1977 (2021/22 renovation claimed); total ~$6,861/mo before rent, ~$5,936–$6,111/mo after 50% of modelled suite rent ($1,500–$1,850) — above the $5,000 target even if rented; $505/sqft; City Park lead; listed Nov 30, 2026 (~6 days on market) |
+
+Not selected this round: Maple Ridge 25-22810 113 Avenue ($689,888, R3169948 — fenced yard and the lowest total of the candidate set, but 1,308 sqft and ~67 days on market); Langley 3-6651 203 Street ($719,900, R3185019 — cheapest $/sqft, but the ad does not advertise a fenced yard, patio only); Port Moody 949 Blackstock Road ($749,800, R3184091 — fenced backyard, but 1,052 sqft, 1977 build, no garage); Port Coquitlam 3-1370 Riverwood Gate ($888,000, R3130131 — spacious fenced backyard, but ~184 days on market and total ~$5,038/mo, above target). Pitt Meadows candidates could not be page-verified this round (Zolo returned HTTP 429).
+
+## December 6 refresh follow-up priorities
+
+- P68 Clayton: verify catchment via the SD36 locator (Katzie / Lord Tweedsmuir leads only; Hazelgrove and Latimer Road also named nearby); yard exclusivity and strata documents still to verify.
+- P69 Willoughby Heights: verify catchment via the SD35 locator (Lynn Fripps / Langley Secondary leads only); yard exclusivity and strata documents still to verify.
+- P70 Langley City: verify catchment via the SD35 locator (Blacklock Fine Arts / Langley Secondary leads; the listing's nearby list also named Brookswood Secondary — the secondary lead conflicts); suite permit, tenancy and achievable rent are unverified — the after-rent total depends on them and stays above target at modelled rents.
+- P06 South Surrey: pending at $685,000 (contract change Nov 25, 2026).
+- P35 Pitt Meadows: strata fee still not credibly shown (EstateBlock lists Maintenance Fee 0 — left null, not $0).
+- P49 Port Moody: tax still not shown on sources read Dec 6, 2026; year-built sources conflict (2000/2001/2002) — record keeps 2002.
+- P08, P12, P21: same-day primary-page confirmation outstanding (rate-limited Dec 6; freshest reads Dec 1–2, 2026).
+- P64–P67: district-confirmed catchments still outstanding (listing leads only).
+
+## Scope limits
+
+P70's suite rent is an exploratory two-bedroom asking-rent sensitivity (R05/R06, Willoughby), not achieved rent; the ad's $1,750/month claim is unverified. No rental income is assumed for the townhouse additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P68–P70. School safety, suite permits and live availability beyond Dec 6 remain unverified for all three additions; the catchments are listing leads only, not district-confirmed.
