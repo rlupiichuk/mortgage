@@ -511,6 +511,18 @@
       "grades": "K–5",
       "url": "https://www.sd35.bc.ca/blacklock",
       "level": "elementary"
+    },
+    "maryhill": {
+      "name": "École Mary Hill Elementary School",
+      "grades": "K–5",
+      "url": "https://www.sd43.bc.ca/maryhill",
+      "level": "elementary"
+    },
+    "pittriver": {
+      "name": "École Pitt River Middle School",
+      "grades": "6–8",
+      "url": "https://www.sd43.bc.ca/pittriver/",
+      "level": "middle"
     }
   },
   "properties": {
@@ -979,20 +991,36 @@
     },
     "P17": {
       "district": "SD43",
-      "current": [],
+      "current": [
+        "maryhill",
+        "pittriver",
+        "riverside"
+      ],
       "future": [],
       "future_effective": null,
-      "status": "Nearby fallback; assignment unconfirmed",
-      "notes": "Official school identity pages verified; public listing/nearby leads only. No district-confirmed address result, capacity or school safety conclusion.",
+      "status": "District-confirmed via Baragar School Locator, checked 2026-12-06",
+      "notes": "District-confirmed via the SD43 Baragar School Locator for 2450 Lobb Avenue, checked Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12). Central Community Elementary is not the catchment elementary. Locator result is at street-number level (2450 Lobb Avenue as a whole, not unit 35 specifically). No capacity, before/after care, or school safety conclusion. No Fraser Institute rating for École Mary Hill Elementary was verified.",
       "locator_url": "https://sd43.bc.ca/cross-catchment",
       "sources": [
+        {
+          "label": "District-confirmed catchment (Baragar School Locator)",
+          "url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=bc43"
+        },
         {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/port-coquitlam-real-estate/2450-lobb-avenue/35"
         },
         {
-          "label": "Official school identity: Central Community Elementary",
-          "url": "https://www.sd43.bc.ca/central"
+          "label": "Official school identity: École Mary Hill Elementary School",
+          "url": "https://www.sd43.bc.ca/maryhill"
+        },
+        {
+          "label": "Official school identity: École Pitt River Middle School",
+          "url": "https://www.sd43.bc.ca/pittriver/"
+        },
+        {
+          "label": "Official school identity: École Riverside Secondary",
+          "url": "https://www.sd43.bc.ca/riverside"
         }
       ],
       "safety_research": {
@@ -1000,18 +1028,7 @@
         "notes": "School identity and policies cannot establish low bullying, drug or gang incidence. Obtain current school-specific safety/belonging evidence.",
         "url": "https://www.sd43.bc.ca/central"
       },
-      "nearest_fallback": {
-        "elementary": {
-          "school": "central",
-          "source": "https://www.zolo.ca/port-coquitlam-real-estate/2450-lobb-avenue/35",
-          "notes": "Nearest identified regular public/nearby lead in this desktop pass, not an exhaustive distance ranking or confirmed catchment. Verify assignment and eligibility."
-        },
-        "secondary": {
-          "school": "riverside",
-          "source": "https://www.zolo.ca/port-coquitlam-real-estate/2450-lobb-avenue/35",
-          "notes": "Nearest identified regular public/nearby lead in this desktop pass, not an exhaustive distance ranking or confirmed catchment. Verify assignment and eligibility."
-        }
-      }
+      "nearest_fallback": {}
     },
     "P18": {
       "district": "SD43",

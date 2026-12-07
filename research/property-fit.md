@@ -332,11 +332,11 @@ Important notes:
 
 Three bedrooms, advertised fenced yard and access to Gates Park; total monthly planning estimate ~$4,757/mo, just within the $5,000 total target.
 
-Central elementary indicator is 3.9/10. Strata fee is relatively high, and exact school assignment, safety and unit exposure need review.
+École Mary Hill Elementary has no verified Fraser Institute 2023/24 rating; catchment district-confirmed Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12) — Central Community Elementary is not the catchment elementary. Strata fee is relatively high, and school safety and unit exposure need review.
 
 Important notes:
 
-- Central elementary indicator is 3.9/10. Strata fee is relatively high, and exact school assignment, safety and unit exposure need review.
+- École Mary Hill Elementary has no verified Fraser Institute 2023/24 rating; catchment district-confirmed Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12) — Central Community Elementary is not the catchment elementary. Strata fee is relatively high, and school safety and unit exposure need review.
 - Rough park walking range crosses the 30-minute target; verify a practical entrance/route.
 
 ## P18 — 109-550 Seaborne Place
