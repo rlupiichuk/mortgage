@@ -260,3 +260,29 @@ Not selected this round: Maple Ridge 25-22810 113 Avenue ($689,888, R3169948 —
 ## Scope limits
 
 P70's suite rent is an exploratory two-bedroom asking-rent sensitivity (R05/R06, Willoughby), not achieved rent; the ad's $1,750/month claim is unverified. No rental income is assumed for the townhouse additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P68–P70. School safety, suite permits and live availability beyond Dec 6 remain unverified for all three additions; the catchments are listing leads only, not district-confirmed.
+
+# Tenth expansion: December 13 refresh replacements (P71–P73)
+
+Added P71–P73 on 2026-12-13 to replace three homes that left the active comparison in the weekly refresh (P07 terminated; P17 and P32 pending — see the research log). Three resale townhouses with advertised fenced yards, all verified Active on Zolo.ca on 2026-12-13. The sample is now 73 homes, with 48 active candidates. No new fit leaders: P71, P72 and P73 score 6.5/10; the leaders remain P31, P40 and P54 at 7.0/10, none scores above 7.0.
+
+| ID | Address | Asking | Note |
+|---|---|---:|---|
+| P71 | [16-19480 66 Avenue](https://www.zolo.ca/surrey-real-estate/19480-66-avenue/16) · Clayton | $700,000 | 6.5 fit; fully fenced west-facing yard; 3 bed / 2.5 bath, 1,462 sqft, 2009; total ~$3,790/mo, within target; $479/sqft; double tandem garage; low strata ($305.15/mo); Starr Park lead; listed Nov 27, 2026, cut $10,000 on Dec 2 |
+| P72 | [14-13260 236 Street](https://www.zolo.ca/maple-ridge-real-estate/13260-236-street/14) · Silver Valley | $710,000 | 6.5 fit; end unit, fully fenced yard with artificial turf; 3 bed / 2.5 bath, 1,466 sqft, 2018; total ~$3,970/mo, within target; $484/sqft; oversized tandem garage; Maple Ridge Park lead; listed Dec 7, 2026; open house Dec 13, 3:00-5:00 pm; tax figures conflict across feeds ($4,302 vs $7,302 — record uses $4,302) |
+| P73 | [36-16488 64 Avenue](https://www.zolo.ca/surrey-real-estate/16488-64-avenue/36) · Cloverdale | $755,000 | 6.5 fit; fully fenced yard; 3 bed / 2.5 bath, 1,474 sqft, 2016; total ~$4,144/mo, within target; $512/sqft; tandem garage; low strata ($308.74/mo); Cloverdale Athletic Park lead; listed Nov 25, 2026 |
+
+Not selected this round: Surrey 59-9688 162a Street ($849,900, R3187213 — 2021 Fleetwood Tynehead build with fenced yard and Tynehead Park next door, but total ~$4,800/mo sits near the ceiling); Pitt Meadows 11752 Harris Road ($1,099,999, R3188567 — detached with an advertised 1-bed basement suite, but the suite is classified unauthorized and no rent is claimed); Langley 43-20451 84 Avenue ($740,000, R3188360 — yard unclear from the ad, possibly front yard only); Port Coquitlam 34-2719 St. Michael Street ($828,000, R3181183 — huge backyard and $63/mo bare-land strata, but 1978 build and parking count unreliable).
+
+## December 13 refresh follow-up priorities
+
+- P71 Clayton: verify catchment via the SD36 locator (Latimer Road / Hazelgrove / Lord Tweedsmuir nearby leads only); yard exclusivity and strata documents still to verify.
+- P72 Silver Valley: verify catchment via the SD42 locator — same complex as P37, whose district-confirmed catchment is Yennadon / Garibaldi, not the Harry Hooge / Thomas Haney nearby lead; resolve the tax conflict ($4,302 vs $7,302); yard exclusivity and strata documents still to verify.
+- P73 Cloverdale: verify catchment via the SD36 locator (A.J. McLellan named in the ad); yard exclusivity and strata documents still to verify.
+- P07 Albion: terminated Dec 8, 2026 per Zolo; no close price shown, no relist found. P17 Port Coquitlam: pending (Active Under Contract Dec 8–9), no close price shown. P32 Burke Mountain: pending at $825,000 (contract change Nov 30, 2026) — $74,000 below its $899,000 ask.
+- P12 Langley City: relisted Dec 7, 2026 at $1,029,900 under R3188292; still a hold (yard/rental configuration and GST unresolved, total ~$6,279/mo).
+- P37, P64–P70: catchments district-confirmed Dec 13, 2026 (see research log); listing leads were wrong for six of the eight.
+- P35 Pitt Meadows: strata fee still not credibly shown (left null, not $0). P26 and P44: same-day primary-page confirmation outstanding (rate limit; freshest data Dec 3 / ~Dec 12).
+
+## Scope limits
+
+No new rental income is assumed for these additions. Crime remains jurisdiction-level context. New park ranges use rough geocoded proximity estimates at family pace, not network routes; no new geocoded route observations were added for P71–P73. School safety and live availability beyond Dec 13 remain unverified for all three additions; the catchments are listing leads only, not district-confirmed.

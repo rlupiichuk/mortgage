@@ -523,6 +523,36 @@
       "grades": "6–8",
       "url": "https://www.sd43.bc.ca/pittriver/",
       "level": "middle"
+    },
+    "yennadon": {
+      "name": "Yennadon Elementary",
+      "grades": "K–7",
+      "url": "https://elementary.sd42.ca/yennadon/",
+      "level": "elementary"
+    },
+    "jameskennedy": {
+      "name": "James Kennedy Elementary",
+      "grades": "K–7",
+      "url": "https://www.sd35.bc.ca/jke",
+      "level": "elementary"
+    },
+    "richardbulpitt": {
+      "name": "Richard Bulpitt Elementary",
+      "grades": "K–5",
+      "url": "https://www.sd35.bc.ca/richardbulpitt",
+      "level": "elementary"
+    },
+    "cindrich": {
+      "name": "Cindrich Elementary",
+      "grades": "K–7",
+      "url": "https://www.surreyschools.ca",
+      "level": "elementary"
+    },
+    "ajmclellan": {
+      "name": "A.J. McLellan Elementary",
+      "grades": "K–7",
+      "url": "https://www.surreyschools.ca",
+      "level": "elementary"
     }
   },
   "properties": {
@@ -1698,26 +1728,22 @@
     "P37": {
       "district": "SD42",
       "current": [
-        "harryhooge",
-        "thss"
+        "yennadon",
+        "garibaldi"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Official school identity pages verified; public listing/nearby leads only. No district-confirmed address result, capacity or school safety conclusion. Elementary and secondary leads follow the Zolo nearby-schools list for this unit (Harry Hooge Elementary; Thomas Haney Secondary).",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD42 Baragar School Locator for 13260 236 Street, checked Dec 13, 2026: Yennadon Elementary (K–7) and Garibaldi Secondary (8–12). The listing lead (Harry Hooge Elementary / Thomas Haney Secondary) was wrong on both. French Immersion track shown separately: Eric Langton Elementary / Maple Ridge Secondary. Locator result is at street-number level (13260 236 Street as a whole, not unit 30 specifically). No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd42.ca/school-locator/",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD42 Baragar School Locator)",
+          "url": "https://www.sd42.ca/school-locator/"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/maple-ridge-real-estate/13260-236-street/30"
-        },
-        {
-          "label": "Official school identity: Harry Hooge Elementary",
-          "url": "https://elementary.sd42.ca/harryhooge/"
-        },
-        {
-          "label": "Official school identity: Thomas Haney Secondary",
-          "url": "https://secondary.sd42.ca/thss/"
         }
       ],
       "safety_research": {
@@ -2593,21 +2619,17 @@
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Alexander Robinson Elementary; Thomas Haney Secondary; Maple Ridge Elementary and Maple Ridge Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD42 Baragar School Locator for 11252 Cottonwood Drive, checked Dec 13, 2026: Alexander Robinson Elementary (K–7) and Thomas Haney Secondary (8–12). The listing lead matched exactly. French Immersion track shown separately: Maple Ridge Elementary / Eric Langton Elementary / Maple Ridge Secondary. Locator result is at street-number level (11252 Cottonwood Drive as a whole, not unit 57 specifically). No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd42.ca/school-locator/",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD42 Baragar School Locator)",
+          "url": "https://www.sd42.ca/school-locator/"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/maple-ridge-real-estate/11252-cottonwood-drive/57"
-        },
-        {
-          "label": "Official school identity: Alexander Robinson Elementary",
-          "url": "http://elementary.sd42.ca/alexanderrobinson/"
-        },
-        {
-          "label": "Official school identity: Thomas Haney Secondary",
-          "url": "https://secondary.sd42.ca/thss/"
         }
       ],
       "safety_research": {
@@ -2620,26 +2642,22 @@
     "P65": {
       "district": "SD35",
       "current": [
-        "topham",
+        "jameskennedy",
         "walnutgrovesecondary"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Topham Elementary; Walnut Grove Secondary; James Kennedy Elementary and Langley Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion.",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD35 Baragar School Locator for 21535 88 Avenue, checked Dec 13, 2026: James Kennedy Elementary (K–7) and Walnut Grove Secondary (8–12). The listing lead correctly named Walnut Grove Secondary but incorrectly named Topham Elementary. Locator result is at street-number level (21535 88 Avenue as a whole, not unit 44 specifically). No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd35.bc.ca/school-locator",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD35 Baragar School Locator)",
+          "url": "https://www.sd35.bc.ca/school-locator"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/langley-real-estate/21535-88-avenue/44"
-        },
-        {
-          "label": "Official school identity: Topham Elementary",
-          "url": "https://www.sd35.bc.ca/topham"
-        },
-        {
-          "label": "Official school identity: Walnut Grove Secondary",
-          "url": "https://www.sd35.bc.ca/wgss"
         }
       ],
       "safety_research": {
@@ -2652,26 +2670,22 @@
     "P66": {
       "district": "SD36",
       "current": [
-        "bettyhuff",
+        "cindrich",
         "queene"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Betty Huff Elementary; Queen Elizabeth Secondary; Cindrich Elementary, A H P Matthew Elementary and Enver Creek Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD36 Baragar School Locator for 13499 92 Avenue, checked Dec 13, 2026: Cindrich Elementary (K–7) and Queen Elizabeth Secondary (8–12). The listing lead correctly named Queen Elizabeth Secondary but incorrectly named Betty Huff Elementary. Locator result is at street-number level (13499 92 Avenue as a whole, not unit 54 specifically). Capacity figures shown by the locator: Cindrich Elementary capacity 515, enrolment 407; Queen Elizabeth Secondary capacity 1,600, enrolment 1,528. No before/after care or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
       "locator_url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD36 Baragar School Locator)",
+          "url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/surrey-real-estate/13499-92-avenue/54"
-        },
-        {
-          "label": "Official school identity: Betty Huff Elementary",
-          "url": "https://www.surreyschools.ca/bettyhuff"
-        },
-        {
-          "label": "Official school identity: Queen Elizabeth Secondary",
-          "url": "https://www.surreyschools.ca/queene?id=1040"
         }
       ],
       "safety_research": {
@@ -2684,26 +2698,22 @@
     "P67": {
       "district": "SD42",
       "current": [
-        "alexanderrobinson",
+        "albion",
         "srt"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this home (Alexander Robinson Elementary; Samuel Robertson Technical Secondary; Fort Langley Elementary and Meadowridge also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD42 Baragar School Locator for the 10252–10296 243a Street range, checked Dec 13, 2026: Albion Elementary (K–7) and Samuel Robertson Technical Secondary (8–12). The listing lead correctly named Samuel Robertson Technical but incorrectly named Alexander Robinson Elementary. French Immersion track shown separately: Maple Ridge Elementary / Eric Langton Elementary / Maple Ridge Secondary. Locator result is at street-range level. No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd42.ca/school-locator/",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD42 Baragar School Locator)",
+          "url": "https://www.sd42.ca/school-locator/"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/maple-ridge-real-estate/10256-243a-street"
-        },
-        {
-          "label": "Official school identity: Alexander Robinson Elementary",
-          "url": "http://elementary.sd42.ca/alexanderrobinson/"
-        },
-        {
-          "label": "Official school identity: Samuel Robertson Technical Secondary",
-          "url": "https://secondary.sd42.ca/srt/"
         }
       ],
       "safety_research": {
@@ -2717,25 +2727,21 @@
       "district": "SD36",
       "current": [
         "katzie",
-        "lordtweedsmuir"
+        "clayton"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Katzie Elementary named in the ad; Hazelgrove Elementary, Latimer Road Elementary and Lord Tweedsmuir Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD36 Baragar School Locator for 19551 66 Avenue, checked Dec 13, 2026: Katzie Elementary (K–7) and Clayton Heights Secondary (8–12). The listing lead correctly named Katzie Elementary but incorrectly named Lord Tweedsmuir Secondary. Locator result is at street-number level (19551 66 Avenue as a whole, not unit 88 specifically). Capacity figures shown by the locator: Katzie Elementary capacity 650, enrolment 662; Clayton Heights Secondary capacity 1,000, enrolment 1,299 — enrolment above stated capacity at both, no explicit warning shown. No before/after care or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
       "locator_url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD36 Baragar School Locator)",
+          "url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/surrey-real-estate/19551-66-avenue/88"
-        },
-        {
-          "label": "Official school identity: Katzie Elementary",
-          "url": "https://www.surreyschools.ca/katzie"
-        },
-        {
-          "label": "Official school identity: Lord Tweedsmuir Secondary",
-          "url": "https://surreyschools.ca/tweeds/our-school"
         }
       ],
       "safety_research": {
@@ -2748,26 +2754,27 @@
     "P69": {
       "district": "SD35",
       "current": [
-        "lynnfripps",
-        "lss"
+        "richardbulpitt",
+        "yorkson",
+        "remountain"
       ],
-      "future": [],
-      "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Lynn Fripps Elementary and Alex Hope Elementary named nearby; Langley Secondary lead). No district-confirmed address result, middle-school assignment, capacity or school safety conclusion.",
+      "future": [
+        "richardbulpitt",
+        "yorkson",
+        "edss"
+      ],
+      "future_effective": "2027-28",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD35 Baragar School Locator for 7938 209 Street, checked Dec 13, 2026: Richard Bulpitt Elementary (K–5), Yorkson Creek Middle (6–8) and R.E. Mountain Secondary (9–12), changing to stɑtl̓əw̓ Middle School and Emery Dosdall Secondary in 2027-28. The listing lead (Lynn Fripps Elementary / Langley Secondary) was wrong on both. Locator result is at street-number level (7938 209 Street as a whole, not unit 71 specifically). No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd35.bc.ca/school-locator",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD35 Baragar School Locator)",
+          "url": "https://www.sd35.bc.ca/school-locator"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/langley-real-estate/7938-209-street/71"
-        },
-        {
-          "label": "Official school identity: Lynn Fripps Elementary",
-          "url": "https://www.sd35.bc.ca/lynnfripps"
-        },
-        {
-          "label": "Official school identity: Langley Secondary",
-          "url": "https://www.sd35.bc.ca/lss"
         }
       ],
       "safety_research": {
@@ -2781,31 +2788,100 @@
       "district": "SD35",
       "current": [
         "blacklock",
+        "stafford",
         "lss"
       ],
       "future": [],
       "future_effective": null,
-      "status": "Listing/nearby lead; verify",
-      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Blacklock Fine Arts Elementary, Douglas Park Community Elementary and Alex Hope Elementary named nearby; the listing's nearby list also named Brookswood Secondary, while Langley Secondary is the City-family lead — the secondary lead conflicts and needs the locator). No district-confirmed address result, middle-school assignment, capacity or school safety conclusion.",
+      "status": "District-confirmed via district school locator, checked 2026-12-13",
+      "notes": "District-confirmed via the SD35 Baragar School Locator for the 20511–20561 50a Avenue range, checked Dec 13, 2026: Blacklock Fine Arts Elementary (K–5), H.D. Stafford Middle (6–8) and Langley Secondary (9–12). The listing lead matched; Brookswood Secondary is not the catchment secondary. Locator result is at street-range level. No capacity figures shown; no before/after care or school safety conclusion.",
       "locator_url": "https://www.sd35.bc.ca/school-locator",
       "sources": [
         {
+          "label": "District-confirmed catchment (SD35 Baragar School Locator)",
+          "url": "https://www.sd35.bc.ca/school-locator"
+        },
+        {
           "label": "Property advertisement / school leads",
           "url": "https://www.zolo.ca/langley-real-estate/20543-50a-avenue"
-        },
-        {
-          "label": "Official school identity: Blacklock Fine Arts Elementary",
-          "url": "https://www.sd35.bc.ca/blacklock"
-        },
-        {
-          "label": "Official school identity: Langley Secondary",
-          "url": "https://www.sd35.bc.ca/lss"
         }
       ],
       "safety_research": {
         "status": "No comparable school-level safety outcome established",
         "notes": "School identity and policies cannot establish low bullying, drug or gang incidence. Obtain current school-specific safety/belonging evidence.",
         "url": "https://www.zolo.ca/langley-real-estate/20543-50a-avenue"
+      },
+      "nearest_fallback": {}
+    },
+    "P71": {
+      "district": "SD36",
+      "current": [
+        "hazel",
+        "lordtweedsmuir"
+      ],
+      "future": [],
+      "future_effective": null,
+      "status": "Listing/nearby lead; verify",
+      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Latimer Road Elementary, Hazelgrove Elementary and Lord Tweedsmuir Secondary named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
+      "locator_url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36",
+      "sources": [
+        {
+          "label": "Property advertisement / school leads",
+          "url": "https://www.zolo.ca/surrey-real-estate/19480-66-avenue/16"
+        }
+      ],
+      "safety_research": {
+        "status": "No comparable school-level safety outcome established",
+        "notes": "School identity and policies cannot establish low bullying, drug or gang incidence. Obtain current school-specific safety/belonging evidence.",
+        "url": "https://www.zolo.ca/surrey-real-estate/19480-66-avenue/16"
+      },
+      "nearest_fallback": {}
+    },
+    "P72": {
+      "district": "SD42",
+      "current": [
+        "harryhooge",
+        "thss"
+      ],
+      "future": [],
+      "future_effective": null,
+      "status": "Listing/nearby lead; verify",
+      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (Harry Hooge Elementary and Thomas Haney Secondary named nearby). Same complex as P37, whose district-confirmed catchment is Yennadon Elementary / Garibaldi Secondary — verify for this unit before relying on either. No district-confirmed address result, capacity or school safety conclusion. SD42 has no separate middle school (K–7 / 8–12).",
+      "locator_url": "https://www.sd42.ca/school-locator/",
+      "sources": [
+        {
+          "label": "Property advertisement / school leads",
+          "url": "https://www.zolo.ca/maple-ridge-real-estate/13260-236-street/14"
+        }
+      ],
+      "safety_research": {
+        "status": "No comparable school-level safety outcome established",
+        "notes": "School identity and policies cannot establish low bullying, drug or gang incidence. Obtain current school-specific safety/belonging evidence.",
+        "url": "https://www.zolo.ca/maple-ridge-real-estate/13260-236-street/14"
+      },
+      "nearest_fallback": {}
+    },
+    "P73": {
+      "district": "SD36",
+      "current": [
+        "ajmclellan",
+        "fleetwoodpark"
+      ],
+      "future": [],
+      "future_effective": null,
+      "status": "Listing/nearby lead; verify",
+      "notes": "Listing/nearby school leads only, from the Zolo.ca listing page for this unit (A.J. McLellan Elementary named in the ad as walking distance; Surrey Centre Elementary and Fleetwood Park Secondary also named nearby). No district-confirmed address result, capacity or school safety conclusion. SD36 has no separate middle school (K–7 / 8–12).",
+      "locator_url": "https://mybaragar.com/index.cfm?event=page.SchoolLocatorPublic&DistrictCode=BC36",
+      "sources": [
+        {
+          "label": "Property advertisement / school leads",
+          "url": "https://www.zolo.ca/surrey-real-estate/16488-64-avenue/36"
+        }
+      ],
+      "safety_research": {
+        "status": "No comparable school-level safety outcome established",
+        "notes": "School identity and policies cannot establish low bullying, drug or gang incidence. Obtain current school-specific safety/belonging evidence.",
+        "url": "https://www.zolo.ca/surrey-real-estate/16488-64-avenue/36"
       },
       "nearest_fallback": {}
     }

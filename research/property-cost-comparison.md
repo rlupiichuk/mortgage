@@ -27,7 +27,7 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P09 | [6926 190 Street](https://www.google.com/maps/search/?api=1&query=6926+190+Street%2C+Surrey%2C+BC%2C+Canada) | $1,099,000 | $4,818 | $0 | $5,066 | $5,240 | $6,706 | $5,968–$6,006 | $3,711–$3,768 |
 | P10 | [27191 28A Avenue](https://www.google.com/maps/search/?api=1&query=27191+28A+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $999,000 | $4,250 | $0 | $4,503 | $4,625 | $6,008 | $6,008 | not modelled |
 | P11 | [20030 48 Avenue](https://www.google.com/maps/search/?api=1&query=20030+48+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $1,199,000 | $5,385 | $0 | $5,867 | $5,874 | $7,423 | $7,423 | not modelled |
-| P12 | [4536 208 Street](https://www.google.com/maps/search/?api=1&query=4536+208+Street%2C+Langley+City%2C+BC%2C+Canada) | $1,099,000 | $4,818 | $0 | $5,336 | $5,262 | $6,728 | $6,728 | not modelled |
+| P12 | [4536 208 Street](https://www.google.com/maps/search/?api=1&query=4536+208+Street%2C+Langley+City%2C+BC%2C+Canada) | $1,029,900 | $4,426 | $0 | $5,336 | $4,870 | $6,279 | $6,279 | not modelled |
 | P13 | [8-19240 119 Avenue](https://www.google.com/maps/search/?api=1&query=8-19240+119+Avenue%2C+Pitt+Meadows%2C+BC%2C+Canada) | $675,000 | $2,412 | $409 | $4,738 | $3,216 | $3,847 | $3,847 | not modelled |
 | P14 | [42-19141 124 Avenue](https://www.google.com/maps/search/?api=1&query=42-19141+124+Avenue%2C+Pitt+Meadows%2C+BC%2C+Canada) | $733,000 | $2,741 | $397 | $4,905 | $3,547 | $4,202 | $4,202 | not modelled |
 | P15 | [14-22128 48A Avenue](https://www.google.com/maps/search/?api=1&query=14-22128+48A+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $795,000 | $3,093 | $357 | $3,063 | $3,705 | $4,386 | $4,386 | not modelled |
@@ -64,7 +64,7 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P46 | [231 Balmoral Place](https://www.google.com/maps/search/?api=1&query=231+Balmoral+Place%2C+Port+Moody%2C+BC%2C+Canada) | $748,000 | $2,826 | $403 | $3,431 | $3,515 | $4,177 | $4,177 | not modelled |
 | P47 | [461 Carlsen Place](https://www.google.com/maps/search/?api=1&query=461+Carlsen+Place%2C+Port+Moody%2C+BC%2C+Canada) | $849,000 | $3,399 | $561 | $3,948 | $4,289 | $4,993 | $4,993 | not modelled |
 | P48 | [520 Cardiff Way](https://www.google.com/maps/search/?api=1&query=520+Cardiff+Way%2C+Port+Moody%2C+BC%2C+Canada) | $824,800 | $3,262 | $656 | $3,741 | $4,229 | $4,923 | $4,923 | not modelled |
-| P49 | [23-15 Forest Park Way](https://www.google.com/maps/search/?api=1&query=23-15+Forest+Park+Way%2C+Port+Moody%2C+BC%2C+Canada) | $799,900 | $3,120 | $437 | $3,577 | $3,856 | $4,539 | $4,539 | not modelled |
+| P49 | [23-15 Forest Park Way](https://www.google.com/maps/search/?api=1&query=23-15+Forest+Park+Way%2C+Port+Moody%2C+BC%2C+Canada) | $799,900 | $3,120 | $437 | $3,577 | $3,855 | $4,539 | $4,539 | not modelled |
 | P50 | [57-65 Foxwood Drive](https://www.google.com/maps/search/?api=1&query=57-65+Foxwood+Drive%2C+Port+Moody%2C+BC%2C+Canada) | $879,000 | $3,569 | $569 | $3,529 | $4,432 | $5,149 | $5,149 | not modelled |
 | P51 | [110-8068 207 Street](https://www.google.com/maps/search/?api=1&query=110-8068+207+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $869,900 | $3,518 | $400 | $3,215 | $4,186 | $4,898 | $4,898 | not modelled |
 | P52 | [41-20222 96 Avenue](https://www.google.com/maps/search/?api=1&query=41-20222+96+Avenue%2C+Township+of+Langley%2C+BC%2C+Canada) | $899,000 | $3,683 | $471 | $3,183 | $4,419 | $5,144 | $5,144 | not modelled |
@@ -86,6 +86,9 @@ The HTML total-expense column and CSV total_expenses fields use the broader owne
 | P68 | [88-19551 66 Avenue](https://www.google.com/maps/search/?api=1&query=88-19551+66+Avenue%2C+Surrey%2C+BC%2C+Canada) | $735,000 | $2,752 | $405 | $3,190 | $3,423 | $4,079 | $4,079 | not modelled |
 | P69 | [71-7938 209 Street](https://www.google.com/maps/search/?api=1&query=71-7938+209+Street%2C+Township+of+Langley%2C+BC%2C+Canada) | $725,000 | $2,695 | $353 | $2,857 | $3,286 | $3,939 | $3,939 | not modelled |
 | P70 | [20543 50a Avenue](https://www.google.com/maps/search/?api=1&query=20543+50a+Avenue%2C+Langley+City%2C+BC%2C+Canada) | $1,099,900 | $4,823 | $0 | $6,863 | $5,395 | $6,861 | $5,936–$6,111 | $3,435–$3,698 |
+| P71 | [16-19480 66 Avenue](https://www.google.com/maps/search/?api=1&query=16-19480+66+Avenue%2C+Surrey%2C+BC%2C+Canada) | $700,000 | $2,554 | $305 | $3,476 | $3,148 | $3,790 | $3,790 | not modelled |
+| P72 | [14-13260 236 Street](https://www.google.com/maps/search/?api=1&query=14-13260+236+Street%2C+Maple+Ridge%2C+BC%2C+Canada) | $710,000 | $2,610 | $355 | $4,302 | $3,324 | $3,970 | $3,970 | not modelled |
+| P73 | [36-16488 64 Avenue](https://www.google.com/maps/search/?api=1&query=36-16488+64+Avenue%2C+Surrey%2C+BC%2C+Canada) | $755,000 | $2,866 | $309 | $3,664 | $3,480 | $4,144 | $4,144 | not modelled |
 
 ## Mortgage sensitivity
 

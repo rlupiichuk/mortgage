@@ -113,7 +113,7 @@
       "score": 4.0,
       "label": "Suite strategy comparator; weaker budget fit",
       "strengths": "Advertised existing one-bedroom suite, fenced yard and Albion Park lead; newer $1.089M listing modestly improves cost versus the previous sample.",
-      "concerns": "Total monthly planning estimate ~$5,974–$6,174/mo after modelled rent, above the $5,000 total target; needs ~$3,600/mo gross rent to meet it. Small lot limits yard; academics and school safety need evidence. Permits, tenancy and rent must be established.",
+      "concerns": "Total monthly planning estimate ~$5,974–$6,174/mo after modelled rent, above the $5,000 total target; needs ~$3,600/mo gross rent to meet it. Small lot limits yard; academics and school safety need evidence. Permits, tenancy and rent must be established. Now terminated — Zolo shows status Terminated, contract status change Dec 8, 2026, no close price shown (checked Dec 13, 2026) — retained as a priced comparable.",
       "confidence": "Low",
       "important_notes": [
         "Suite permits, tenancy and achievable rent are unverified; total after modelled rent ~$5,974–$6,174/mo, above the $5,000 total target.",
@@ -176,7 +176,7 @@
       "score": 2.0,
       "label": "Weak current fit",
       "strengths": "Newer construction and park/trail access may appeal; preliminary school pathway includes a separate middle school.",
-      "concerns": "Total monthly planning estimate ~$6,728/mo with no verified rental offset, above the $5,000 total target (mortgage ~$4,818). Usable backyard is unestablished; 208 Street arterial exposure directly conflicts with your quiet-street preference. GST, rental configuration and school safety remain unresolved.",
+      "concerns": "Total monthly planning estimate ~$6,279/mo at the Dec 7, 2026 relist price of $1,029,900 with no verified rental offset, above the $5,000 total target (mortgage ~$4,426). Usable backyard is unestablished; 208 Street arterial exposure directly conflicts with your quiet-street preference. GST, rental configuration and school safety remain unresolved.",
       "confidence": "Low",
       "important_notes": [
         "208 Street arterial exposure and unestablished usable backyard conflict with key preferences.",
@@ -249,7 +249,7 @@
       "score": 5.5,
       "label": "Outdoor/commute candidate; academic tradeoff",
       "strengths": "Three bedrooms, advertised fenced yard and access to Gates Park; total monthly planning estimate ~$4,756/mo, just within the $5,000 total target.",
-      "concerns": "École Mary Hill Elementary has no verified Fraser Institute 2023/24 rating; catchment district-confirmed Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12) — Central Community Elementary is not the catchment elementary. Strata fee is relatively high, and school safety and unit exposure need review.",
+      "concerns": "École Mary Hill Elementary has no verified Fraser Institute 2023/24 rating; catchment district-confirmed Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12) — Central Community Elementary is not the catchment elementary. Strata fee is relatively high, and school safety and unit exposure need review. Now pending — Active Under Contract as of Dec 8-9, 2026, no close price shown (checked Dec 13, 2026) — retained as a priced comparable.",
       "confidence": "Low",
       "important_notes": [
         "École Mary Hill Elementary has no verified Fraser Institute 2023/24 rating; catchment district-confirmed Dec 6, 2026: École Mary Hill Elementary (K–5) → École Pitt River Middle (6–8) → École Riverside Secondary (9–12) — Central Community Elementary is not the catchment elementary. Strata fee is relatively high, and school safety and unit exposure need review.",
@@ -316,10 +316,10 @@
         "Nearest elementary academic indicator is 4.2/10; assignment and school safety need checking. 104 Avenue exposure and longer transit weaken fit.",
         "Rough park walking range crosses the 30-minute target; verify a practical entrance/route."
       ],
-      "market_fit_pct": -3.4,
+      "market_fit_pct": -3.9,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $452/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, -3.4%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $452/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, -3.9%)."
     },
     "P22": {
       "score": 5.0,
@@ -331,10 +331,10 @@
         "Backyard not verified, 232 Street exposure needs checking, and school safety is unproven. Older REW insight record has conflicting facts; use current MLS R3175211.",
         "Rough park walking range crosses the 30-minute target; verify a practical entrance/route."
       ],
-      "market_fit_pct": -3.3,
+      "market_fit_pct": -3.9,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $452/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, -3.3%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $452/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, -3.9%)."
     },
     "P23": {
       "score": 5.5,
@@ -362,8 +362,8 @@
       ],
       "market_fit_pct": 14.7,
       "market_fit_tier": "Above comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $580/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +14.7%)."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $580/sqft vs $506/sqft median for Surrey resale townhouses (n=9, +14.7%)."
     },
     "P25": {
       "score": 5.5,
@@ -479,7 +479,7 @@
       "score": 6.5,
       "label": "Promising — newest build, Burke Mountain",
       "strengths": "Newest build in the batch (2021); 3 bed / 3 bath; strata ($318.02/mo) and tax ($3,592.13, 2025) verified; private fenced backyard; double tandem garage; Riley Park (playground, lookout) roughly 14-22 min walk.",
-      "concerns": "Bath-count discrepancy: listing text says 2.5 bath while the Zolo header says 3 bath — recorded as 3, verify; total monthly planning estimate ~$5,025/mo at 4.75%/25yr with $250k down — just above the $5,000 total target (by ~$25/mo); transit 60-80 min to Waterfront Station via Coquitlam Central; Leigh Elementary has a verified Fraser Institute 2023/24 score of 5.9; catchment and school safety unverified.",
+      "concerns": "Bath-count discrepancy: listing text says 2.5 bath while the Zolo header says 3 bath — recorded as 3, verify; total monthly planning estimate ~$5,025/mo at 4.75%/25yr with $250k down — just above the $5,000 total target (by ~$25/mo); transit 60-80 min to Waterfront Station via Coquitlam Central; Leigh Elementary has a verified Fraser Institute 2023/24 score of 5.9; catchment and school safety unverified. Now pending — Zolo shows status Pending with a $825,000 close price, contract status change Nov 30, 2026 (checked Dec 13, 2026) — retained as a priced comparable.",
       "confidence": "Low",
       "important_notes": [
         "Bath count is unresolved: listing text 2.5 bath vs Zolo header 3 bath.",
@@ -552,26 +552,26 @@
         "Mortgage-only ~$2,553/mo; total monthly planning estimate ~$3,863/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 3.1,
+      "market_fit_pct": 2.6,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $482/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, +3.1%). 46 days on market; price cut $80,000 on Oct 13, 2026. Zolo home-value estimate $691,753 vs $699,900 asking (-1.2%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $482/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +2.6%). 46 days on market; price cut $80,000 on Oct 13, 2026. Zolo home-value estimate $691,753 vs $699,900 asking (-1.2%)."
     },
     "P37": {
       "score": 6.5,
       "label": "Promising — Silver Valley, 4 bedrooms",
       "strengths": "4 bedrooms; 2017 build; fully fenced front yard and corner unit; strata ($394.60/mo) and tax ($4,365.17, 2026) verified; Maple Ridge Park roughly 7-11 min walk — the closest park in the batch; single garage plus a 2nd space.",
-      "concerns": "Total monthly planning estimate ~$4,136/mo at 4.75%/25yr with $250k down, within the $5,000 total target; tax is high ($4,365.17, 2026); transit 80-110 min to Waterfront Station — the longest range in the batch; Harry Hooge Elementary has no verified Fraser Institute 2023/24 rating; catchment and school safety unverified.",
+      "concerns": "Total monthly planning estimate ~$4,136/mo at 4.75%/25yr with $250k down, within the $5,000 total target; tax is high ($4,365.17, 2026); transit 80-110 min to Waterfront Station — the longest range in the batch; Harry Hooge Elementary has no verified Fraser Institute 2023/24 rating; catchment and school safety unverified. Catchment district-confirmed Dec 13, 2026: Yennadon Elementary (K–7) → Garibaldi Secondary (8–12) — the Harry Hooge / Thomas Haney listing lead was wrong on both.",
       "confidence": "Low",
       "important_notes": [
         "Mortgage-only ~$2,724/mo; total monthly planning estimate ~$4,136/mo.",
         "Asking price is not a sale price.",
         "Relisted Nov 29, 2026 under new MLS R3185791 at $730,000 (was $750,000); open house Nov 29, 1:00-3:00 pm."
       ],
-      "market_fit_pct": -0.6,
+      "market_fit_pct": -1.1,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $465/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, -0.6%). Listed Oct 23, 2026 (fresh listing)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $465/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, -1.1%). Listed Oct 23, 2026 (fresh listing)."
     },
     "P38": {
       "score": 6.0,
@@ -584,10 +584,10 @@
         "Mortgage-only ~$3,120/mo; total monthly planning estimate ~$4,700/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": -22.2,
+      "market_fit_pct": -22.6,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $364/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, -22.2%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $364/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, -22.6%)."
     },
     "P39": {
       "score": 6.5,
@@ -603,8 +603,8 @@
       ],
       "market_fit_pct": 9.3,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $552/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +9.3%). 88 days on market; price cut $20,000 on Sep 21, 2026."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $552/sqft vs $506/sqft median for Surrey resale townhouses (n=9, +9.3%). 88 days on market; price cut $20,000 on Sep 21, 2026."
     },
     "P40": {
       "score": 7.0,
@@ -619,8 +619,8 @@
       ],
       "market_fit_pct": 0.0,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $506/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +0.0%). 15 days on market."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $506/sqft vs $506/sqft median for Surrey resale townhouses (n=9, +0.0%). 15 days on market."
     },
     "P41": {
       "score": 6.0,
@@ -703,10 +703,10 @@
         "Mortgage-only ~$1,986/mo; total monthly planning estimate ~$3,335/mo.",
         "Asking price is not a sale price."
       ],
-      "market_fit_pct": 9.2,
+      "market_fit_pct": 8.5,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $510/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, +9.2%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $510/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +8.5%)."
     },
     "P46": {
       "score": 6.0,
@@ -830,8 +830,8 @@
       ],
       "market_fit_pct": -26.0,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $374/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -26.0%)."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $374/sqft vs $506/sqft median for Surrey resale townhouses (n=9, -26.0%)."
     },
     "P54": {
       "score": 7.0,
@@ -874,10 +874,10 @@
         "Verify SD42 catchment via the district locator before relying on school leads.",
         "Confirm whether any private yard exists beyond the deck/patio, plus strata documents."
       ],
-      "market_fit_pct": -21.4,
+      "market_fit_pct": -21.9,
       "market_fit_tier": "Below comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $367/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, -21.4%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $367/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, -21.9%)."
     },
     "P57": {
       "score": 6.5,
@@ -954,8 +954,8 @@
       ],
       "market_fit_pct": -9.4,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $458/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -9.4%)."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $458/sqft vs $506/sqft median for Surrey resale townhouses (n=9, -9.4%)."
     },
     "P62": {
       "score": 6.5,
@@ -968,10 +968,10 @@
         "Listed Aug 25, 2026; price cut $30,000 on Nov 4, 2026 (was $699,999).",
         "Confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": 11.6,
+      "market_fit_pct": 10.9,
       "market_fit_tier": "Above comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $521/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, +11.6%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $521/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +10.9%)."
     },
     "P63": {
       "score": 6.0,
@@ -985,31 +985,31 @@
         "Marketing text calls it a 4-bedroom home; structured fields (and room list) show 3 bedrooms and 3 bathrooms — the 4th bedroom is likely the main-floor flex room.",
         "Confirm bedroom count, yard exclusivity and strata documents."
       ],
-      "market_fit_pct": 9.0,
+      "market_fit_pct": 8.4,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $510/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, +9.0%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $510/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +8.4%)."
     },
     "P64": {
       "score": 6.5,
       "label": "Promising — huge fenced yard, newer build",
       "strengths": "Total monthly planning estimate ~$4,319/mo, within the $5,000 total target; huge fully fenced newly landscaped backyard with walkout access; 3 bed / 2.5 bath, 1,634 sqft (2014 build); $470/sqft; tandem garage; Pazarena Park lead (~8-14 min walk).",
-      "concerns": "School safety unproven; catchment not district-confirmed (Alexander Robinson / Thomas Haney leads only); transit time unmeasured; yard exclusivity and strata documents unverified; tandem garage; 26 days on market.",
+      "concerns": "School safety unproven; transit time unmeasured; yard exclusivity and strata documents unverified; tandem garage; 26 days on market. Catchment district-confirmed Dec 13, 2026: Alexander Robinson Elementary (K–7) → Thomas Haney Secondary (8–12), matching the listing lead.",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 3, 2026.",
         "Confirm catchment via the SD42 locator; confirm yard exclusivity and strata documents."
       ],
-      "market_fit_pct": 0.6,
+      "market_fit_pct": 0.0,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Maple Ridge resale townhouses (n=10)",
-      "market_fit_note": "Asking $470/sqft vs $467/sqft median for Maple Ridge resale townhouses (n=10, +0.6%)."
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $470/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +0.0%)."
     },
     "P65": {
       "score": 6.0,
       "label": "Promising — 4-bed Walnut Grove, total near ceiling",
       "strengths": "Total monthly planning estimate ~$4,708/mo, within the $5,000 total target; 4 bed / 3.5 bath, 1,768 sqft (2005 build); fenced private yard plus kitchen balcony; $467/sqft; double garage; Walnut Grove Community Park lead (~10-18 min walk).",
-      "concerns": "Price cut $24,000 (Nov 30) to $825,000; total ~$4,708/mo is now further from the $5,000 ceiling; ~54 days on market — ask why it has not sold; school safety unproven; catchment not district-confirmed (Topham / Walnut Grove Secondary leads only); transit time unmeasured; yard exclusivity and strata documents unverified.",
+      "concerns": "Price cut $24,000 (Nov 30) to $825,000; total ~$4,708/mo is now further from the $5,000 ceiling; ~54 days on market — ask why it has not sold; school safety unproven; transit time unmeasured; yard exclusivity and strata documents unverified. Catchment district-confirmed Dec 13, 2026: James Kennedy Elementary (K–7) → Walnut Grove Secondary (8–12) — the Topham Elementary lead was wrong.",
       "confidence": "Low",
       "important_notes": [
         "Listed Oct 13, 2026.",
@@ -1025,7 +1025,7 @@
       "score": 6.0,
       "label": "Promising — fenced yard, older build",
       "strengths": "Total monthly planning estimate ~$4,432/mo, within the $5,000 total target; very private fully fenced backyard with large patio; 3 bed / 2.5 bath, 1,493 sqft (1997 build); $519/sqft; corner unit; side-by-side double garage; Bear Creek Park lead (~16-24 min walk).",
-      "concerns": "1997 build — condition and depreciation report need review; strata $480.83/mo is on the higher side; school safety unproven; catchment not district-confirmed (Betty Huff / Queen Elizabeth leads only); transit time unmeasured; yard exclusivity and strata documents unverified.",
+      "concerns": "1997 build — condition and depreciation report need review; strata $480.83/mo is on the higher side; school safety unproven; transit time unmeasured; yard exclusivity and strata documents unverified. Catchment district-confirmed Dec 13, 2026: Cindrich Elementary (K–7) → Queen Elizabeth Secondary (8–12) — the Betty Huff Elementary lead was wrong.",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 16, 2026.",
@@ -1033,14 +1033,14 @@
       ],
       "market_fit_pct": 2.7,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $519/sqft vs $506/sqft median for Surrey resale townhouses (n=7, +2.7%)."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $519/sqft vs $506/sqft median for Surrey resale townhouses (n=9, +2.7%)."
     },
     "P67": {
       "score": 6.0,
       "label": "Promising — detached with suite, lowest price in its class",
       "strengths": "Lowest asking price among detached-with-suite homes in the sample ($979,000); total monthly planning estimate ~$5,988/mo before rent, ~$5,163–$5,363/mo after 50% of modelled one-bedroom suite rent ($1,250–$1,650) — near the $5,000 total target; advertised self-contained 1-bed suite with separate entry; private fully fenced backyard with sundeck; 4 bed / 3.5 bath, 2,024 sqft (2002 build); $484/sqft; Albion Park lead (~8-16 min walk).",
-      "concerns": "After-rent total only approaches the $5,000 target if the suite is rented at the modelled range — vacant-suite total is above target; suite legality/permits, tenancy and achievable rent unverified; 2002 build — condition review needed; school safety unproven; catchment not district-confirmed (Alexander Robinson / Samuel Robertson Technical leads only); transit time unmeasured; 26 days on market.",
+      "concerns": "After-rent total only approaches the $5,000 target if the suite is rented at the modelled range — vacant-suite total is above target; suite legality/permits, tenancy and achievable rent unverified; 2002 build — condition review needed; school safety unproven; catchment not district-confirmed (Alexander Robinson / Samuel Robertson Technical leads only); transit time unmeasured; 26 days on market. Catchment district-confirmed Dec 13, 2026: Albion Elementary (K–7) → Samuel Robertson Technical Secondary (8–12) — the Alexander Robinson Elementary lead was wrong.",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 3, 2026.",
@@ -1055,7 +1055,7 @@
       "score": 6.5,
       "label": "Promising — 4-bed Clayton, fenced yard, double garage",
       "strengths": "Total monthly planning estimate ~$4,079/mo, within the $5,000 total target; 4 bed / 2.5 bath, 1,533 sqft (2008 build); large fully fenced yard (advertised); $479/sqft; true double garage; end unit; Starr Park lead (~4-10 min walk).",
-      "concerns": "School safety unproven; catchment not district-confirmed (Katzie / Lord Tweedsmuir leads only); transit time unmeasured; yard exclusivity and strata documents unverified; 2008 build — condition and depreciation report need review.",
+      "concerns": "School safety unproven; transit time unmeasured; yard exclusivity and strata documents unverified; 2008 build — condition and depreciation report need review. Catchment district-confirmed Dec 13, 2026: Katzie Elementary (K–7) → Clayton Heights Secondary (8–12) — the Lord Tweedsmuir Secondary lead was wrong; enrolment exceeds stated capacity at both schools (Katzie 662 vs 650; Clayton Heights 1,299 vs 1,000).",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 24, 2026.",
@@ -1063,14 +1063,14 @@
       ],
       "market_fit_pct": -5.2,
       "market_fit_tier": "In line with comparable asking prices",
-      "market_fit_basis": "Surrey resale townhouses (n=7)",
-      "market_fit_note": "Asking $479/sqft vs $506/sqft median for Surrey resale townhouses (n=7, -5.2%)."
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $479/sqft vs $506/sqft median for Surrey resale townhouses (n=9, -5.2%)."
     },
     "P69": {
       "score": 6.5,
       "label": "Promising — fresh Willoughby listing, low total",
       "strengths": "Total monthly planning estimate ~$3,939/mo, within the $5,000 total target; fenced backyard with garage access (advertised); 3 bed / 2 bath, 1,375 sqft (2011 build); $527/sqft; tandem garage plus full-sized driveway; Yorkson Community Park lead (~10-18 min walk); listed Nov 30, 2026 — fresh to market.",
-      "concerns": "School safety unproven; catchment not district-confirmed (Lynn Fripps / Langley Secondary leads only); transit time unmeasured; yard exclusivity and strata documents unverified; smaller floor area; tandem garage.",
+      "concerns": "School safety unproven; transit time unmeasured; yard exclusivity and strata documents unverified; smaller floor area; tandem garage. Catchment district-confirmed Dec 13, 2026: Richard Bulpitt Elementary (K–5) → Yorkson Creek Middle (6–8) → R.E. Mountain Secondary (9–12), changing to stɑtl̓əw̓ Middle and Emery Dosdall Secondary in 2027-28 — the Lynn Fripps / Langley Secondary lead was wrong on both.",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 30, 2026.",
@@ -1085,7 +1085,7 @@
       "score": 5.0,
       "label": "Conditional — detached with advertised permitted suite, above target",
       "strengths": "Advertised city-permitted 2-bed suite with separate entrance, claimed rented at $1,750/month (unverified); flat fenced backyard on a 6,339 sqft lot; 6 bed / 4 bath, 2,179 sqft (1977 build, 2021/22 renovation claimed); $505/sqft; City Park lead (~4-9 min walk).",
-      "concerns": "Total monthly planning estimate ~$6,861/mo before rent, ~$5,936-$6,111/mo after 50% of modelled two-bedroom suite rent ($1,500-$1,850) — above the $5,000 total target even if rented; suite permit, tenancy and achievable rent unverified; 1977 build — condition review needed despite claimed renovation; school safety unproven; catchment not district-confirmed (Blacklock Fine Arts / Langley Secondary leads only); transit time unmeasured; no garage established.",
+      "concerns": "Total monthly planning estimate ~$6,861/mo before rent, ~$5,936-$6,111/mo after 50% of modelled two-bedroom suite rent ($1,500-$1,850) — above the $5,000 total target even if rented; suite permit, tenancy and achievable rent unverified; 1977 build — condition review needed despite claimed renovation; school safety unproven; catchment not district-confirmed (Blacklock Fine Arts / Langley Secondary leads only); transit time unmeasured; no garage established. Catchment district-confirmed Dec 13, 2026: Blacklock Fine Arts Elementary (K–5) → H.D. Stafford Middle (6–8) → Langley Secondary (9–12), matching the listing lead.",
       "confidence": "Low",
       "important_notes": [
         "Listed Nov 30, 2026.",
@@ -1095,6 +1095,51 @@
       "market_fit_tier": "In line with comparable asking prices",
       "market_fit_basis": "detached with advertised existing suites, all cities (n=5)",
       "market_fit_note": "Asking $505/sqft vs $484/sqft median for detached with advertised existing suites, all cities (n=5, +4.4%)."
+    },
+    "P71": {
+      "score": 6.5,
+      "label": "Promising — Clayton, fenced yard, low total",
+      "strengths": "Total monthly planning estimate ~$3,790/mo, within the $5,000 total target; 3 bed / 2.5 bath, 1,462 sqft (2009 build); fully fenced west-facing yard (advertised); $479/sqft; low strata ($305.15/mo); Starr Park lead (~4-10 min walk).",
+      "concerns": "School safety unproven; catchment not district-confirmed (Latimer Road / Hazelgrove / Lord Tweedsmuir nearby leads only); transit time unmeasured; yard exclusivity and strata documents unverified; tandem garage.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Nov 27, 2026; price cut $10,000 on Dec 2, 2026 to $700,000.",
+        "Confirm catchment via the SD36 locator; confirm yard exclusivity and strata documents."
+      ],
+      "market_fit_pct": -5.3,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $479/sqft vs $506/sqft median for Surrey resale townhouses (n=9, -5.3%)."
+    },
+    "P72": {
+      "score": 6.5,
+      "label": "Promising — Silver Valley end unit, fenced yard",
+      "strengths": "Total monthly planning estimate ~$3,970/mo, within the $5,000 total target; 3 bed / 2.5 bath end unit, 1,466 sqft (2018 build); fully fenced yard with artificial turf (advertised); $484/sqft; Maple Ridge Park lead (~7-11 min walk); open house Dec 13, 2026, 3:00-5:00 pm.",
+      "concerns": "School safety unproven; catchment not district-confirmed (Harry Hooge / Thomas Haney nearby leads; same complex as P37, whose confirmed catchment is Yennadon / Garibaldi — verify for this unit); tax figures conflict across feeds ($4,302 vs $7,302) — total uses $4,302; transit time unmeasured; yard exclusivity and strata documents unverified.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Dec 7, 2026; end unit in the same Rockridge complex as P37.",
+        "Resolve the tax conflict before offer; confirm catchment via the SD42 locator."
+      ],
+      "market_fit_pct": 3.0,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "Maple Ridge resale townhouses (n=11)",
+      "market_fit_note": "Asking $484/sqft vs $470/sqft median for Maple Ridge resale townhouses (n=11, +3.0%)."
+    },
+    "P73": {
+      "score": 6.5,
+      "label": "Promising — Cloverdale, fenced yard, newer build",
+      "strengths": "Total monthly planning estimate ~$4,144/mo, within the $5,000 total target; 3 bed / 2.5 bath, 1,474 sqft (2016 build); fully fenced yard (advertised); $512/sqft; low strata ($308.74/mo); Cloverdale Athletic Park lead (~5-12 min walk).",
+      "concerns": "School safety unproven; catchment not district-confirmed (A.J. McLellan Elementary named in the ad; Surrey Centre / Fleetwood Park nearby leads); transit time unmeasured; yard exclusivity and strata documents unverified; tandem garage.",
+      "confidence": "Low",
+      "important_notes": [
+        "Listed Nov 25, 2026.",
+        "Confirm catchment via the SD36 locator; confirm yard exclusivity and strata documents."
+      ],
+      "market_fit_pct": 1.3,
+      "market_fit_tier": "In line with comparable asking prices",
+      "market_fit_basis": "Surrey resale townhouses (n=9)",
+      "market_fit_note": "Asking $512/sqft vs $506/sqft median for Surrey resale townhouses (n=9, +1.3%)."
     }
   }
 }

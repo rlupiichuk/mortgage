@@ -40,6 +40,9 @@ This compares asking prices with asking prices inside this sample. It is not a v
 | 6.5/10 | P64 — 57-11252 Cottonwood Drive | Promising — huge fenced yard, newer build |
 | 6.5/10 | P68 — 88-19551 66 Avenue | Promising — 4-bed Clayton, fenced yard, double garage |
 | 6.5/10 | P69 — 71-7938 209 Street | Promising — fresh Willoughby listing, low total |
+| 6.5/10 | P71 — 16-19480 66 Avenue | Promising — Clayton, fenced yard, low total |
+| 6.5/10 | P72 — 14-13260 236 Street | Promising — Silver Valley end unit, fenced yard |
+| 6.5/10 | P73 — 36-16488 64 Avenue | Promising — Cloverdale, fenced yard, newer build |
 | 6.0/10 | P04 — 9-8968 208 Street | Promising if buffered from 208 Street |
 | 6.0/10 | P13 — 8-19240 119 Avenue | Lower-cost yard candidate |
 | 6.0/10 | P28 — 32-9525 204 Street | Promising — walk-out fenced yard, strong elementary lead |
@@ -185,7 +188,7 @@ Important notes:
 
 **4.0/10 · Suite strategy comparator; weaker budget fit · low confidence**
 
-**Availability update 2026-11-01: relisted** — now under new MLS R3179229 at $1,039,000 (was R3171788 at $1,089,000); confirmed active; open house Nov 1, 10:30 am–12:00 pm.
+**Availability update 2026-12-13: removed** — Zolo shows status Terminated, contract status change Dec 8, 2026; no close price shown and no relist found. No longer an active candidate; retain as an Albion pricing comparable.
 
 Advertised existing one-bedroom suite, fenced yard and Albion Park lead; newer $1.089M listing modestly improves cost versus the previous sample.
 
@@ -259,9 +262,11 @@ Important notes:
 
 **2.0/10 · Weak current fit · low confidence**
 
+**Availability update 2026-12-13: relisted** — now under new MLS R3188292 at $1,029,900 (was R3163557 at $1,099,000), listed ~Dec 7, 2026; confirmed active; open house Dec 13, 12:00–4:00 pm.
+
 Newer construction and park/trail access may appeal; preliminary school pathway includes a separate middle school.
 
-Total monthly planning estimate ~$6,728/mo with no verified rental offset, above the $5,000 total target (mortgage ~$4,818). Usable backyard is unestablished; 208 Street arterial exposure directly conflicts with your quiet-street preference. GST, rental configuration and school safety remain unresolved.
+Total monthly planning estimate ~$6,279/mo at the relist price with no verified rental offset, above the $5,000 total target (mortgage ~$4,426). Usable backyard is unestablished; 208 Street arterial exposure directly conflicts with your quiet-street preference. GST, rental configuration and school safety remain unresolved.
 
 Important notes:
 
@@ -329,6 +334,8 @@ Important notes:
 ## P17 — 35-2450 Lobb Avenue
 
 **5.5/10 · Outdoor/commute candidate; academic tradeoff · low confidence**
+
+**Availability update 2026-12-13: pending** — Active Under Contract as of Dec 8–9, 2026; no close price shown. No longer an active candidate; retain as a Port Coquitlam pricing comparable.
 
 Three bedrooms, advertised fenced yard and access to Gates Park; total monthly planning estimate ~$4,757/mo, just within the $5,000 total target.
 
@@ -543,6 +550,8 @@ Important notes:
 ## P32 — 112-1225 Mitchell Street
 
 **6.5/10 · Promising — newest build, Burke Mountain · low confidence**
+
+**Availability update 2026-12-13: pending** — Zolo shows status Pending with an $825,000 close price (contract status change Nov 30, 2026). No longer an active candidate; retain as a Burke Mountain pricing comparable.
 
 Newest build in the batch (2021); 3 bed / 3 bath; strata ($318.02/mo) and tax ($3,592.13, 2025) verified; private fenced backyard; double tandem garage; Riley Park (playground, lookout) roughly 14-22 min walk.
 
